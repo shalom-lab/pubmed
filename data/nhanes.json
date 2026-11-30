@@ -163378,7 +163378,7 @@
     "sortfirstauthor": "Kurç D",
     "journal": "MethodsX",
     "issn": "2215-0161",
-    "essn": "",
+    "essn": "2215-0161",
     "doi": "doi: 10.1016/j.mex.2026.104252",
     "sortpubdate": "2026/11/12 00:00",
     "epubdate": "2026 Nov 12"
@@ -163669,5 +163669,263 @@
     "doi": "doi: 10.1007/s12020-026-04873-4",
     "sortpubdate": "2026/11/26 00:00",
     "epubdate": "2026 Nov 26"
+  },
+  {
+    "name": "NHANES",
+    "id": "43107641",
+    "title": "Estimating Periodontitis Experience Under Informative Tooth Loss.",
+    "source": "Community Dent Oral Epidemiol",
+    "pubdate": "2026 Nov 29",
+    "authors": [
+      "McCormick KM",
+      "Guzzo G",
+      "Amarasena N"
+    ],
+    "lastauthor": "Amarasena N",
+    "sortfirstauthor": "McCormick KM",
+    "journal": "Community dentistry and oral epidemiology",
+    "issn": "0301-5661",
+    "essn": "1600-0528",
+    "doi": "doi: 10.1111/cdoe.70154",
+    "sortpubdate": "2026/11/29 00:00",
+    "epubdate": "2026 Nov 29"
+  },
+  {
+    "name": "NHANES",
+    "id": "43107329",
+    "title": "Health literacy in relation to nutrient intake and physical activity among Korean older adults: a nationally representative cross-sectional study.",
+    "source": "Prev Med Rep",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Lee JY"
+    ],
+    "lastauthor": "Lee JY",
+    "sortfirstauthor": "Lee JY",
+    "journal": "Preventive medicine reports",
+    "issn": "2211-3355",
+    "essn": "2211-3355",
+    "doi": "doi: 10.1016/j.pmedr.2026.103727",
+    "sortpubdate": "2026/11/19 00:00",
+    "epubdate": "2026 Nov 19"
+  },
+  {
+    "name": "NHANES",
+    "id": "43107145",
+    "title": "Double Burden of Malnutrition in the United States: High Prevalence, Racial Disparities, and Disease-Specific Patterns in a Nationally Representative Sample.",
+    "source": "Curr Dev Nutr",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Roldán Vernon E",
+      "Pérez W",
+      "Franco R",
+      "Lane G"
+    ],
+    "lastauthor": "Lane G",
+    "sortfirstauthor": "Roldán Vernon E",
+    "journal": "Current developments in nutrition",
+    "issn": "",
+    "essn": "2475-2991",
+    "doi": "doi: 10.1016/j.cdnut.2026.109579",
+    "sortpubdate": "2026/11/02 00:00",
+    "epubdate": "2026 Nov 2"
+  },
+  {
+    "name": "NHANES",
+    "id": "43107025",
+    "title": "Analysis of composite immune-inflam matory indices using interpretable machine learning for identifying prevalent metabolic dysfunction-associated steatotic liver disease in patients with diabetes.",
+    "source": "Ther Adv Endocrinol Metab",
+    "pubdate": "2026",
+    "authors": [
+      "Li C",
+      "Li Y",
+      "Fu Y",
+      "Zheng H",
+      "Zhang J",
+      "Zhang X",
+      "Xue S",
+      "Zhou R",
+      "Zhao H",
+      "Sun W"
+    ],
+    "lastauthor": "Sun W",
+    "sortfirstauthor": "Li C",
+    "journal": "Therapeutic advances in endocrinology and metabolism",
+    "issn": "2042-0188",
+    "essn": "2042-0196",
+    "doi": "doi: 10.1177/20420188261500264",
+    "sortpubdate": "2026/10/20 00:00",
+    "epubdate": "2026 Oct 20"
+  },
+  {
+    "name": "NHANES",
+    "id": "43106898",
+    "title": "Dietary protein intake relative to adult and older-adult reference intakes in type 2 diabetes, by use of glucagon-like peptide-1 receptor agonists: A nationally representative cross-sectional study.",
+    "source": "Obes Pillars",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Harvey JT",
+      "Baek J",
+      "Caouette JL",
+      "Lapane KL"
+    ],
+    "lastauthor": "Lapane KL",
+    "sortfirstauthor": "Harvey JT",
+    "journal": "Obesity pillars",
+    "issn": "",
+    "essn": "2667-3681",
+    "doi": "doi: 10.1016/j.obpill.2026.100354",
+    "sortpubdate": "2026/11/12 00:00",
+    "epubdate": "2026 Nov 12"
+  },
+  {
+    "name": "NHANES",
+    "id": "43106866",
+    "title": "Machine learning and multianalyte patient-based real-time quality control for simulated chemistry disturbances: Internal evaluation and NHANES-based transportability analysis.",
+    "source": "J Pathol Inform",
+    "pubdate": "2026 Nov",
+    "authors": [
+      "Dabeer S",
+      "Palitanawala H"
+    ],
+    "lastauthor": "Palitanawala H",
+    "sortfirstauthor": "Dabeer S",
+    "journal": "Journal of pathology informatics",
+    "issn": "2229-5089",
+    "essn": "2153-3539",
+    "doi": "doi: 10.1016/j.jpi.2026.100754",
+    "sortpubdate": "2026/11/09 00:00",
+    "epubdate": "2026 Nov 9"
+  },
+  {
+    "name": "NHANES",
+    "id": "43106707",
+    "title": "Metal mixture inflammatory index and risk of infertility among US adults: a cross-sectional NHANES study.",
+    "source": "Hum Fertil (Camb)",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Cui J",
+      "Zhang J",
+      "Li X"
+    ],
+    "lastauthor": "Li X",
+    "sortfirstauthor": "Cui J",
+    "journal": "Human fertility (Cambridge, England)",
+    "issn": "1464-7273",
+    "essn": "1742-8149",
+    "doi": "doi: 10.1080/14647273.2026.2767992",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": "2026 Nov 28"
+  },
+  {
+    "name": "NHANES",
+    "id": "43106626",
+    "title": "Comparative associations of TyG, TyG-BMI, TyG-WC, and TyG-WWI with blood pressure phenotypes and arterial stiffness: findings from NHANES 1999-2018.",
+    "source": "BMC Cardiovasc Disord",
+    "pubdate": "2026 Sep 23",
+    "authors": [
+      "Song M",
+      "Li J",
+      "Yang Z"
+    ],
+    "lastauthor": "Yang Z",
+    "sortfirstauthor": "Song M",
+    "journal": "BMC cardiovascular disorders",
+    "issn": "",
+    "essn": "1471-2261",
+    "doi": "doi: 10.1186/s12872-026-06672-1",
+    "sortpubdate": "2026/09/23 00:00",
+    "epubdate": "2026 Sep 23"
+  },
+  {
+    "name": "NHANES",
+    "id": "43106258",
+    "title": "Development and external validation of a risk prediction model for periodontitis using routine blood parameters and clinical covariates.",
+    "source": "Clin Oral Investig",
+    "pubdate": "2026 Nov 28",
+    "authors": [
+      "Wu M",
+      "Liu Q",
+      "Wang Y",
+      "Li L",
+      "Yang L",
+      "Dai F",
+      "Huang Y",
+      "Cheng G",
+      "Zhu H",
+      "Song L"
+    ],
+    "lastauthor": "Song L",
+    "sortfirstauthor": "Wu M",
+    "journal": "Clinical oral investigations",
+    "issn": "1432-6981",
+    "essn": "1436-3771",
+    "doi": "pii: 621. doi: 10.1007/s00784-026-07313-9",
+    "sortpubdate": "2026/11/28 00:00",
+    "epubdate": "2026 Nov 28"
+  },
+  {
+    "name": "NHANES",
+    "id": "43104487",
+    "title": "Joint association of the composite cholesterol-high-density lipoprotein-glucose index and psychological burden with prevalent cardiometabolic multimorbidity: integrating lipid, glycemic, and psychological dimensions.",
+    "source": "Lipids Health Dis",
+    "pubdate": "2026 Nov 18",
+    "authors": [
+      "Chen Y",
+      "Xiao N",
+      "Ju H",
+      "Zhou Q",
+      "Kong X",
+      "Zhao X"
+    ],
+    "lastauthor": "Zhao X",
+    "sortfirstauthor": "Chen Y",
+    "journal": "Lipids in health and disease",
+    "issn": "",
+    "essn": "1476-511X",
+    "doi": "doi: 10.1186/s12944-026-03123-w",
+    "sortpubdate": "2026/11/18 00:00",
+    "epubdate": "2026 Nov 18"
+  },
+  {
+    "name": "NHANES",
+    "id": "43104455",
+    "title": "Joint associations of comorbidity burden and polypharmacy with depressive symptoms, and joint effects of comorbidity burden, polypharmacy, and depressive symptoms on all-cause mortality among US adults aged 45 years and older: a dual cross-sectional and cohort study.",
+    "source": "BMC Public Health",
+    "pubdate": "2026 Sep 8",
+    "authors": [
+      "Tian R",
+      "Xiong G",
+      "Wang X",
+      "Wu J"
+    ],
+    "lastauthor": "Wu J",
+    "sortfirstauthor": "Tian R",
+    "journal": "BMC public health",
+    "issn": "",
+    "essn": "1471-2458",
+    "doi": "doi: 10.1186/s12889-026-29383-w",
+    "sortpubdate": "2026/09/08 00:00",
+    "epubdate": "2026 Sep 8"
+  },
+  {
+    "name": "NHANES",
+    "id": "43104350",
+    "title": "Vitamin D status and breast cancer prevalence among US women: a descriptive cross‑sectional analysis of NHANES 2001‑2018.",
+    "source": "BMC Public Health",
+    "pubdate": "2026 Sep 7",
+    "authors": [
+      "Malasevskaia I",
+      "Rebellow D",
+      "Baltodano D",
+      "Vijayan V"
+    ],
+    "lastauthor": "Vijayan V",
+    "sortfirstauthor": "Malasevskaia I",
+    "journal": "BMC public health",
+    "issn": "",
+    "essn": "1471-2458",
+    "doi": "doi: 10.1186/s12889-026-29343-4",
+    "sortpubdate": "2026/09/07 00:00",
+    "epubdate": "2026 Sep 7"
   }
 ]

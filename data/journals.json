@@ -17604,7 +17604,8 @@
   {
     "source": "Eye Brain",
     "journal": "Eye and brain",
-    "issn": "1179-2744"
+    "issn": "1179-2744",
+    "essn": "1179-2744"
   },
   {
     "source": "BMC Biotechnol",
@@ -17627,5 +17628,11 @@
     "journal": "European journal of haematology",
     "issn": "0902-4441",
     "essn": "1600-0609"
+  },
+  {
+    "source": "J Pathol Inform",
+    "journal": "Journal of pathology informatics",
+    "issn": "2229-5089",
+    "essn": "2153-3539"
   }
 ]

@@ -116271,7 +116271,7 @@
     "lastauthor": "Zeng XT",
     "sortfirstauthor": "Luo LS",
     "journal": "Military Medical Research",
-    "issn": "",
+    "issn": "2095-7467",
     "essn": "2054-9369",
     "doi": "doi: 10.1016/j.mmr.2026.100081",
     "sortpubdate": "2026/01/01 00:00",
@@ -116295,7 +116295,7 @@
     "sortfirstauthor": "Gembillo G",
     "journal": "Health services insights",
     "issn": "1178-6329",
-    "essn": "",
+    "essn": "1178-6329",
     "doi": "doi: 10.1177/11786329261492352",
     "sortpubdate": "2026/11/06 00:00",
     "epubdate": "2026 Nov 6"
@@ -116348,5 +116348,74 @@
     "doi": "doi: 10.1016/j.msksp.2026.103707",
     "sortpubdate": "2026/11/25 00:00",
     "epubdate": "2026 Nov 25"
+  },
+  {
+    "name": "GBD database",
+    "id": "43107410",
+    "title": "Occupational Health in Undergraduate Medical Education: An Under-Represented Discipline in a Curative-Oriented System.",
+    "source": "Cureus",
+    "pubdate": "2026 Oct",
+    "authors": [
+      "Almeida PP",
+      "Dias M",
+      "Teixeira I",
+      "Andrade AC"
+    ],
+    "lastauthor": "Andrade AC",
+    "sortfirstauthor": "Almeida PP",
+    "journal": "Cureus",
+    "issn": "2168-8184",
+    "essn": "2168-8184",
+    "doi": "doi: 10.7759/cureus.118773",
+    "sortpubdate": "2026/10/29 00:00",
+    "epubdate": "2026 Oct 29"
+  },
+  {
+    "name": "GBD database",
+    "id": "43107203",
+    "title": "Global Burden and Elimination Progress of Viral Hepatitis B and C Toward the 2030 WHO Targets: A Structured Review of Epidemiology, Inequities, and Service Delivery Gaps.",
+    "source": "Cureus",
+    "pubdate": "2026 Oct",
+    "authors": [
+      "Ahmad S",
+      "Mahfouz M",
+      "Khaliq M",
+      "Naveed H",
+      "Bargaa I",
+      "Abedalaziz YA",
+      "Shah KK"
+    ],
+    "lastauthor": "Shah KK",
+    "sortfirstauthor": "Ahmad S",
+    "journal": "Cureus",
+    "issn": "2168-8184",
+    "essn": "2168-8184",
+    "doi": "doi: 10.7759/cureus.118767",
+    "sortpubdate": "2026/10/29 00:00",
+    "epubdate": "2026 Oct 29"
+  },
+  {
+    "name": "GBD database",
+    "id": "43106888",
+    "title": "Economic welfare burden of pancreatic cancer in low- and middle-income countries.",
+    "source": "iScience",
+    "pubdate": "2026 Dec 22",
+    "authors": [
+      "Wang G",
+      "Cui Y",
+      "Zhu H",
+      "Wei Y",
+      "Xu S",
+      "Sun Q",
+      "Wang C"
+    ],
+    "lastauthor": "Wang C",
+    "sortfirstauthor": "Wang G",
+    "journal": "iScience",
+    "issn": "",
+    "essn": "2589-0042",
+    "doi": "doi: 10.1016/j.isci.2026.118312",
+    "sortpubdate": "2026/11/20 00:00",
+    "epubdate": "2026 Nov 20"
   }
 ]
