@@ -13966,5 +13966,45 @@
     "doi": "pii: kwag302. doi: 10.1093/aje/kwag302",
     "sortpubdate": "2026/11/25 00:00",
     "epubdate": "2026 Nov 25"
+  },
+  {
+    "name": "American Journal of Epidemiology",
+    "id": "43109332",
+    "title": "Response to letter to the editor, \"live-birth selection and the interpretation of hyperemesis gravidarum and adverse pregnancy outcomes\".",
+    "source": "Am J Epidemiol",
+    "pubdate": "2026 Nov 27",
+    "authors": [
+      "Gardner RM",
+      "Mayo JA",
+      "Winn VD",
+      "Shaw GM",
+      "Simard JF"
+    ],
+    "lastauthor": "Simard JF",
+    "sortfirstauthor": "Gardner RM",
+    "journal": "American journal of epidemiology",
+    "issn": "0002-9262",
+    "essn": "1476-6256",
+    "doi": "pii: kwag304. doi: 10.1093/aje/kwag304",
+    "sortpubdate": "2026/11/27 00:00",
+    "epubdate": "2026 Nov 27"
+  },
+  {
+    "name": "American Journal of Epidemiology",
+    "id": "43109327",
+    "title": "Re: \"causal machine learning for treatment effect heterogeneity: interpretation, benchmarking, validation\".",
+    "source": "Am J Epidemiol",
+    "pubdate": "2026 Nov 27",
+    "authors": [
+      "Serra-Burriel M"
+    ],
+    "lastauthor": "Serra-Burriel M",
+    "sortfirstauthor": "Serra-Burriel M",
+    "journal": "American journal of epidemiology",
+    "issn": "0002-9262",
+    "essn": "1476-6256",
+    "doi": "pii: kwag305. doi: 10.1093/aje/kwag305",
+    "sortpubdate": "2026/11/27 00:00",
+    "epubdate": "2026 Nov 27"
   }
 ]

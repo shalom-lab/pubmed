@@ -74014,10 +74014,10 @@
   },
   {
     "name": "GBD database",
-    "id": "42224392",
-    "title": "Rising lung cancer burden attributable to high fasting plasma glucose in women aged ≥50 years: age-, SDI-, and BRICS-specific patterns from GBD 1990-2021.",
+    "id": "43112298",
+    "title": "Rising Lung Cancer Burden Attributable to High Fasting Plasma Glucose in Women Aged ≥50 Years: Age-, SDI-, and BRICS-Specific Patterns from GBD 1990-2021.",
     "source": "Oncology",
-    "pubdate": "2026 Jun 1",
+    "pubdate": "2026 Nov 30",
     "authors": [
       "Lin L",
       "Huang X",
@@ -74031,8 +74031,8 @@
     "issn": "0030-2414",
     "essn": "1423-0232",
     "doi": "doi: 10.1159/000552661",
-    "sortpubdate": "2026/06/01 00:00",
-    "epubdate": "2026 Jun 1"
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": ""
   },
   {
     "name": "GBD database",
@@ -116417,5 +116417,291 @@
     "doi": "doi: 10.1016/j.isci.2026.118312",
     "sortpubdate": "2026/11/20 00:00",
     "epubdate": "2026 Nov 20"
+  },
+  {
+    "name": "GBD database",
+    "id": "43115070",
+    "title": "Global Burden and Projections of Chronic Kidney Disease in Adults Aged 65 Years and Older, 1990-2030.",
+    "source": "Nephrology (Carlton)",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Li WW",
+      "Zha F",
+      "Shi CH",
+      "Deng YY"
+    ],
+    "lastauthor": "Deng YY",
+    "sortfirstauthor": "Li WW",
+    "journal": "Nephrology (Carlton, Vic.)",
+    "issn": "1320-5358",
+    "essn": "1440-1797",
+    "doi": "pii: e70332. doi: 10.1111/nep.70332",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43112136",
+    "title": "Global, regional, and national burden and trends of alcohol-attributable liver cancer and gallbladder and biliary tract cancer, 1990-2021: An analysis of Global Burden of Disease data.",
+    "source": "Medicine (Baltimore)",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Li Q",
+      "Chen Y"
+    ],
+    "lastauthor": "Chen Y",
+    "sortfirstauthor": "Li Q",
+    "journal": "Medicine",
+    "issn": "0025-7974",
+    "essn": "1536-5964",
+    "doi": "doi: 10.1097/MD.0000000000051633",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43112087",
+    "title": "Burden of neonatal disorders globally and in BRICS+ Countries, 1990 to 2023: A cross-sectional observational study based on the Global Burden of Disease 2023 database.",
+    "source": "Medicine (Baltimore)",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Wu H",
+      "Wu W",
+      "Wen Q",
+      "Lv Z"
+    ],
+    "lastauthor": "Lv Z",
+    "sortfirstauthor": "Wu H",
+    "journal": "Medicine",
+    "issn": "0025-7974",
+    "essn": "1536-5964",
+    "doi": "doi: 10.1097/MD.0000000000051705",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43112070",
+    "title": "Trends and forecasts in the burden of lower extremity peripheral arterial disease in China and globally: An analysis of incidence, prevalence, and DALYs across age and gender.",
+    "source": "Medicine (Baltimore)",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Miao J",
+      "Wang Y"
+    ],
+    "lastauthor": "Wang Y",
+    "sortfirstauthor": "Miao J",
+    "journal": "Medicine",
+    "issn": "0025-7974",
+    "essn": "1536-5964",
+    "doi": "doi: 10.1097/MD.0000000000050876",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43112067",
+    "title": "Global, regional, and national burden of tuberculosis for adults aged 55 and older from 1990 to 2021: An analysis of the Global Burden of Disease Study 2021.",
+    "source": "Medicine (Baltimore)",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Su B",
+      "Shao C",
+      "Chen L",
+      "Zhang S",
+      "Zhou R",
+      "Chen T",
+      "Xu X",
+      "Cui J",
+      "Gu J",
+      "Lu Z",
+      "Qiu L"
+    ],
+    "lastauthor": "Qiu L",
+    "sortfirstauthor": "Su B",
+    "journal": "Medicine",
+    "issn": "0025-7974",
+    "essn": "1536-5964",
+    "doi": "doi: 10.1097/MD.0000000000051603",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43110685",
+    "title": "Trends in Disability-Adjusted Life Years at the Instituto Mexicano del Seguro Social: A Descriptive Analysis of Four Cross-Sectional Studies (2010-2022).",
+    "source": "Arch Med Res",
+    "pubdate": "2026 Nov 29",
+    "authors": [
+      "Ascencio-Montiel IJ",
+      "Francés-Salgado H",
+      "Juárez-Flores A",
+      "Rascón-Pacheco RA",
+      "Bonifaz-Alfonzo LC",
+      "Pelayo R",
+      "Santos-Carrillo AA"
+    ],
+    "lastauthor": "Santos-Carrillo AA",
+    "sortfirstauthor": "Ascencio-Montiel IJ",
+    "journal": "Archives of medical research",
+    "issn": "0188-4409",
+    "essn": "1873-5487",
+    "doi": "doi: 10.1016/j.arcmed.2026.103567",
+    "sortpubdate": "2026/11/29 00:00",
+    "epubdate": "2026 Nov 29"
+  },
+  {
+    "name": "GBD database",
+    "id": "43110246",
+    "title": "Changing burden of gastrointestinal cancers in China, 1990-2023: a national comparative analysis of trends, risk factors, and liver cancer etiology.",
+    "source": "Clin Res Hepatol Gastroenterol",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Yue Q",
+      "Gong F",
+      "Li K",
+      "Liu J",
+      "Yu R",
+      "Du D",
+      "Peng D",
+      "Luo Y"
+    ],
+    "lastauthor": "Luo Y",
+    "sortfirstauthor": "Yue Q",
+    "journal": "Clinics and research in hepatology and gastroenterology",
+    "issn": "2210-7401",
+    "essn": "2210-741X",
+    "doi": "doi: 10.1016/j.clinre.2026.102978",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": "2026 Nov 30"
+  },
+  {
+    "name": "GBD database",
+    "id": "43110219",
+    "title": "Global mortality burden of bacterial antimicrobial resistance among adults aged 70 years and older, 1990-2050.",
+    "source": "Int J Antimicrob Agents",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Wang S",
+      "Yang X",
+      "Sang S"
+    ],
+    "lastauthor": "Sang S",
+    "sortfirstauthor": "Wang S",
+    "journal": "International journal of antimicrobial agents",
+    "issn": "0924-8579",
+    "essn": "1872-7913",
+    "doi": "doi: 10.1016/j.ijantimicag.2026.108092",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": "2026 Nov 30"
+  },
+  {
+    "name": "GBD database",
+    "id": "43110134",
+    "title": "RGS7 in the brain: Region-specific functions and implications for depression.",
+    "source": "Biochem Pharmacol",
+    "pubdate": "2026 Nov 28",
+    "authors": [
+      "Zhu XX",
+      "Guan W"
+    ],
+    "lastauthor": "Guan W",
+    "sortfirstauthor": "Zhu XX",
+    "journal": "Biochemical pharmacology",
+    "issn": "0006-2952",
+    "essn": "1873-2968",
+    "doi": "doi: 10.1016/j.bcp.2026.118695",
+    "sortpubdate": "2026/11/28 00:00",
+    "epubdate": "2026 Nov 28"
+  },
+  {
+    "name": "GBD database",
+    "id": "43110131",
+    "title": "Global burden and molecular resistance profiles of extensively drug-resistant tuberculosis: complementary analyses of GBD 2021 and genomic isolates from high-burden settings.",
+    "source": "J Adv Res",
+    "pubdate": "2026 Nov 29",
+    "authors": [
+      "Qian W",
+      "Zhang M",
+      "Qiu S",
+      "Zhao J",
+      "Tang Q",
+      "Li L",
+      "Gasevic D",
+      "Zhang L",
+      "Yang Z",
+      "Zhang L"
+    ],
+    "lastauthor": "Zhang L",
+    "sortfirstauthor": "Qian W",
+    "journal": "Journal of advanced research",
+    "issn": "",
+    "essn": "2090-1224",
+    "doi": "pii: S2090-1232(26)00927-6. doi: 10.1016/j.jare.2026.11.037",
+    "sortpubdate": "2026/11/29 00:00",
+    "epubdate": "2026 Nov 29"
+  },
+  {
+    "name": "GBD database",
+    "id": "43110049",
+    "title": "Age-specific trends in type 1 diabetes mortality and prevalence among children and adolescents in South Asia, 2000-2023: a Global Burden of Disease 2023 analysis.",
+    "source": "Diabetes Res Clin Pract",
+    "pubdate": "2026 Nov 29",
+    "authors": [
+      "Flabe AH",
+      "Zabeen B"
+    ],
+    "lastauthor": "Zabeen B",
+    "sortfirstauthor": "Flabe AH",
+    "journal": "Diabetes research and clinical practice",
+    "issn": "0168-8227",
+    "essn": "1872-8227",
+    "doi": "doi: 10.1016/j.diabres.2026.113694",
+    "sortpubdate": "2026/11/29 00:00",
+    "epubdate": "2026 Nov 29"
+  },
+  {
+    "name": "GBD database",
+    "id": "43108895",
+    "title": "Burden and Trend of Skin Cancer in Tigray, Northern Ethiopia: A Systemic Analysis From the Global Burden of Disease Study.",
+    "source": "Cancer Rep (Hoboken)",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Gebregergs GB",
+      "Nigusse AT",
+      "Amare H"
+    ],
+    "lastauthor": "Amare H",
+    "sortfirstauthor": "Gebregergs GB",
+    "journal": "Cancer reports (Hoboken, N.J.)",
+    "issn": "",
+    "essn": "2573-8348",
+    "doi": "pii: e70782. doi: 10.1002/cnr2.70782",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43108199",
+    "title": "Three decades of ischemic heart disease-related heart failure in G20 countries: shifting burden, inequalities, and projections to 2050.",
+    "source": "Mol Med",
+    "pubdate": "2026 Sep 7",
+    "authors": [
+      "Wang C",
+      "Li H",
+      "Xiao F",
+      "Li Z",
+      "Wang J",
+      "Jin M",
+      "Wang S"
+    ],
+    "lastauthor": "Wang S",
+    "sortfirstauthor": "Wang C",
+    "journal": "Molecular medicine (Cambridge, Mass.)",
+    "issn": "1076-1551",
+    "essn": "1528-3658",
+    "doi": "doi: 10.1186/s10020-026-01613-2",
+    "sortpubdate": "2026/09/07 00:00",
+    "epubdate": "2026 Sep 7"
   }
 ]

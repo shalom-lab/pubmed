@@ -12380,7 +12380,7 @@
     "id": "43020122",
     "title": "Beyond Croup: A Phenotype-Based Perspective on Parainfluenza Virus Types in Children.",
     "source": "Pediatrics",
-    "pubdate": "2026 Nov 13",
+    "pubdate": "2026 Dec 1",
     "authors": [
       "Jaramillo-Cerezo A",
       "Parra-Buitrago A",
@@ -12393,8 +12393,8 @@
     "issn": "0031-4005",
     "essn": "1098-4275",
     "doi": "pii: e2026078012. doi: 10.1542/peds.2026-078012",
-    "sortpubdate": "2026/11/13 00:00",
-    "epubdate": "2026 Nov 13"
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
   },
   {
     "name": "RSV seasonality",
@@ -13145,5 +13145,39 @@
     "doi": "doi: 10.3389/fcimb.2026.1940551",
     "sortpubdate": "2026/11/13 00:00",
     "epubdate": "2026 Nov 13"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43081833",
+    "title": "Epidemiology and Subtype Distribution of Respiratory Syncytial Virus in Children Aged 0-36 Months With Severe Acute Respiratory Infection in Mato Grosso do Sul, a Brazilian Border State, 2022-2024.",
+    "source": "Influenza Other Respir Viruses",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Ilis TM",
+      "Lichs G",
+      "Demarchi LHF",
+      "de Freitas Fiuza Santos T",
+      "Bernardinis N",
+      "Appolinario L",
+      "Silva T",
+      "Cavalcante E",
+      "Sampaio A",
+      "Ferreira L",
+      "Dias AI",
+      "Chaves NR",
+      "Escandolhero VC",
+      "de Mello Almeida Maziero L",
+      "Siqueira MM",
+      "Resende PC",
+      "de Oliveira EF"
+    ],
+    "lastauthor": "de Oliveira EF",
+    "sortfirstauthor": "Ilis TM",
+    "journal": "Influenza and other respiratory viruses",
+    "issn": "1750-2640",
+    "essn": "1750-2659",
+    "doi": "pii: e70365. doi: 10.1111/irv.70365",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
   }
 ]
