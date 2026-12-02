@@ -13179,5 +13179,52 @@
     "doi": "pii: e70365. doi: 10.1111/irv.70365",
     "sortpubdate": "2026/12/01 00:00",
     "epubdate": ""
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43121406",
+    "title": "Analysis of diagnostic yield and duplicative testing reduction using a customizable and reflexive syndromic panel.",
+    "source": "Front Cell Infect Microbiol",
+    "pubdate": "2026",
+    "authors": [
+      "Pike C",
+      "Higdon E",
+      "Davy K",
+      "Bulgrin B",
+      "Arbefeville S",
+      "Wahlig TA"
+    ],
+    "lastauthor": "Wahlig TA",
+    "sortfirstauthor": "Pike C",
+    "journal": "Frontiers in cellular and infection microbiology",
+    "issn": "",
+    "essn": "2235-2988",
+    "doi": "doi: 10.3389/fcimb.2026.1920142",
+    "sortpubdate": "2026/11/17 00:00",
+    "epubdate": "2026 Nov 17"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43120301",
+    "title": "Association between 12 common respiratory pathogens and Streptococcus pneumoniae detection among hospitalized children in Hainan, and characterization of antimicrobial resistance and molecular epidemiology in pneumococcal isolates.",
+    "source": "BMC Microbiol",
+    "pubdate": "2026 Sep 11",
+    "authors": [
+      "Wang M",
+      "Jia H",
+      "Chen T",
+      "Zhang X",
+      "Tian G",
+      "Zou C",
+      "Li L"
+    ],
+    "lastauthor": "Li L",
+    "sortfirstauthor": "Wang M",
+    "journal": "BMC microbiology",
+    "issn": "",
+    "essn": "1471-2180",
+    "doi": "pii: 1086. doi: 10.1186/s12866-026-05641-0",
+    "sortpubdate": "2026/09/11 00:00",
+    "epubdate": "2026 Sep 11"
   }
 ]

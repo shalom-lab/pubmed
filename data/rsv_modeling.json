@@ -11006,5 +11006,57 @@
     "doi": "doi: 10.1016/j.talanta.2026.131016",
     "sortpubdate": "2026/11/23 00:00",
     "epubdate": "2026 Nov 23"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43121095",
+    "title": "A Bayesian Latent-Class Model Framework to Estimate Disease Burden of Respiratory Syncytial Virus in Adults Using Imperfect and Heterogeneous Laboratory Diagnostic Data.",
+    "source": "Influenza Other Respir Viruses",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Cong B",
+      "Kulkarni D",
+      "Zhang H",
+      "Wang C",
+      "Begier E",
+      "Liang C",
+      "Vyse A",
+      "Uppal S",
+      "Wang X",
+      "Nair H",
+      "Li Y"
+    ],
+    "lastauthor": "Li Y",
+    "sortfirstauthor": "Cong B",
+    "journal": "Influenza and other respiratory viruses",
+    "issn": "1750-2640",
+    "essn": "1750-2659",
+    "doi": "pii: e70346. doi: 10.1111/irv.70346",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43117495",
+    "title": "Economic Evaluation of RSV Vaccination Strategies in Older Adults in Italy: Implications for National Immunization Policy.",
+    "source": "Clin Drug Investig",
+    "pubdate": "2026 Dec 1",
+    "authors": [
+      "Antonini D",
+      "Meggiolaro A",
+      "Sane Schepisi M",
+      "Silenzi A",
+      "De Ponti E",
+      "Cuciniello R",
+      "Rezza G"
+    ],
+    "lastauthor": "Rezza G",
+    "sortfirstauthor": "Antonini D",
+    "journal": "Clinical drug investigation",
+    "issn": "1173-2563",
+    "essn": "1179-1918",
+    "doi": "doi: 10.1007/s40261-026-01610-7",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": "2026 Dec 1"
   }
 ]
