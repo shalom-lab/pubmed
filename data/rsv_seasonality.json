@@ -12704,7 +12704,7 @@
     "id": "43071705",
     "title": "Multi-model forecasting of respiratory disease activity in Germany during the 2024-2025 season.",
     "source": "PLoS Comput Biol",
-    "pubdate": "2026 Nov 23",
+    "pubdate": "2026 Nov",
     "authors": [
       "Bracher J",
       "Wolffram D",
@@ -13224,6 +13224,53 @@
     "issn": "",
     "essn": "1471-2180",
     "doi": "pii: 1086. doi: 10.1186/s12866-026-05641-0",
+    "sortpubdate": "2026/09/11 00:00",
+    "epubdate": "2026 Sep 11"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43128677",
+    "title": "Human bocavirus infection among hospitalized children in eastern China: epidemiology, co-infection, and time-series forecasting.",
+    "source": "Front Public Health",
+    "pubdate": "2026",
+    "authors": [
+      "Yang R",
+      "Meng X",
+      "Zhao Y",
+      "Wang N",
+      "Zhang Z",
+      "Zhou J"
+    ],
+    "lastauthor": "Zhou J",
+    "sortfirstauthor": "Yang R",
+    "journal": "Frontiers in public health",
+    "issn": "",
+    "essn": "2296-2565",
+    "doi": "doi: 10.3389/fpubh.2026.1920412",
+    "sortpubdate": "2026/11/18 00:00",
+    "epubdate": "2026 Nov 18"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43120301",
+    "title": "Association between 12 common respiratory pathogens and Streptococcus pneumoniae detection among hospitalized children in Hainan, and characterization of antimicrobial resistance and molecular epidemiology in pneumococcal isolates.",
+    "source": "BMC Microbiol",
+    "pubdate": "2026 Sep 11",
+    "authors": [
+      "Wang M",
+      "Jia H",
+      "Chen T",
+      "Zhang X",
+      "Tian G",
+      "Zou C",
+      "Li L"
+    ],
+    "lastauthor": "Li L",
+    "sortfirstauthor": "Wang M",
+    "journal": "BMC microbiology",
+    "issn": "",
+    "essn": "1471-2180",
+    "doi": "doi: 10.1186/s12866-026-05641-0",
     "sortpubdate": "2026/09/11 00:00",
     "epubdate": "2026 Sep 11"
   }

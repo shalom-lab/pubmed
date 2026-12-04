@@ -10859,7 +10859,7 @@
     "id": "43071705",
     "title": "Multi-model forecasting of respiratory disease activity in Germany during the 2024-2025 season.",
     "source": "PLoS Comput Biol",
-    "pubdate": "2026 Nov 23",
+    "pubdate": "2026 Nov",
     "authors": [
       "Bracher J",
       "Wolffram D",
@@ -11058,5 +11058,52 @@
     "doi": "doi: 10.1007/s40261-026-01610-7",
     "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Dec 1"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43128677",
+    "title": "Human bocavirus infection among hospitalized children in eastern China: epidemiology, co-infection, and time-series forecasting.",
+    "source": "Front Public Health",
+    "pubdate": "2026",
+    "authors": [
+      "Yang R",
+      "Meng X",
+      "Zhao Y",
+      "Wang N",
+      "Zhang Z",
+      "Zhou J"
+    ],
+    "lastauthor": "Zhou J",
+    "sortfirstauthor": "Yang R",
+    "journal": "Frontiers in public health",
+    "issn": "",
+    "essn": "2296-2565",
+    "doi": "doi: 10.3389/fpubh.2026.1920412",
+    "sortpubdate": "2026/11/18 00:00",
+    "epubdate": "2026 Nov 18"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43128418",
+    "title": "Change in respiratory syncytial virus disease burden toward the second year of life after nirsevimab immunization: insights from a two-year follow-up in a self-controlled case series study.",
+    "source": "Front Public Health",
+    "pubdate": "2026",
+    "authors": [
+      "Barbas Del Buey JF",
+      "Alonso García M",
+      "Iñigo Martínez J",
+      "Huerta Cofiño ME",
+      "Morey Montalvo M",
+      "Jiménez Bueno S",
+      "Arce Arnáez A"
+    ],
+    "lastauthor": "Arce Arnáez A",
+    "sortfirstauthor": "Barbas Del Buey JF",
+    "journal": "Frontiers in public health",
+    "issn": "",
+    "essn": "2296-2565",
+    "doi": "doi: 10.3389/fpubh.2026.1920752",
+    "sortpubdate": "2026/11/18 00:00",
+    "epubdate": "2026 Nov 18"
   }
 ]
