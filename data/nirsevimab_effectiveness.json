@@ -8016,7 +8016,7 @@
     "authors": [
       "Mallah N",
       "Razzini JL",
-      "Giné-Vázquez I",
+      "Giné-V��zquez I",
       "Dacosta-Urbieta AI",
       "Álvarez-Smith C",
       "Rivero-Calle I",
@@ -8290,5 +8290,26 @@
     "doi": "doi: 10.3389/fpubh.2026.1920752",
     "sortpubdate": "2026/11/18 00:00",
     "epubdate": "2026 Nov 18"
+  },
+  {
+    "name": "Nirsevimab effectiveness",
+    "id": "43135498",
+    "title": "Effectiveness of nirsevimab in infants and young children with bronchiolitis: a systematic review and meta-analysis.",
+    "source": "Transl Pediatr",
+    "pubdate": "2026 Nov 30",
+    "authors": [
+      "Sun Y",
+      "Zhou M",
+      "Liu L",
+      "Sun L"
+    ],
+    "lastauthor": "Sun L",
+    "sortfirstauthor": "Sun Y",
+    "journal": "Translational pediatrics",
+    "issn": "2224-4344",
+    "essn": "2224-4344",
+    "doi": "doi: 10.21037/tp-2026-0774",
+    "sortpubdate": "2026/11/30 00:00",
+    "epubdate": "2026 Nov 11"
   }
 ]

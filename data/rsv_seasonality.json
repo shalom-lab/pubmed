@@ -12122,7 +12122,7 @@
   {
     "name": "RSV seasonality",
     "id": "42966443",
-    "title": "The Impact of Socioeconomic and Geographic Factors in Respiratory Virus Testing in Australia.",
+    "title": "The impact of socio-economic and geographic factors in respiratory virus testing in Australia.",
     "source": "Int J Infect Dis",
     "pubdate": "2026 Oct 31",
     "authors": [
@@ -12132,9 +12132,9 @@
       "Williamson A",
       "Suresh T",
       "Dwyer DE",
-      "Harris P"
+      "Harris PNA"
     ],
-    "lastauthor": "Harris P",
+    "lastauthor": "Harris PNA",
     "sortfirstauthor": "Kok J",
     "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
     "issn": "1201-9712",
@@ -12666,7 +12666,7 @@
     "id": "43064265",
     "title": "Incremental predictive value of public surveillance indicators for RSV and influenza hospitalizations in older adults.",
     "source": "Ann Epidemiol",
-    "pubdate": "2026 Nov 20",
+    "pubdate": "2026 Dec",
     "authors": [
       "Zheng H",
       "Zhang T",
@@ -12678,7 +12678,7 @@
     "issn": "1047-2797",
     "essn": "1873-2585",
     "doi": "doi: 10.1016/j.annepidem.2026.110321",
-    "sortpubdate": "2026/11/20 00:00",
+    "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Nov 20"
   },
   {
@@ -13273,5 +13273,38 @@
     "doi": "doi: 10.1186/s12866-026-05641-0",
     "sortpubdate": "2026/09/11 00:00",
     "epubdate": "2026 Sep 11"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43133520",
+    "title": "Molecular surveillance of respiratory viruses among outpatients with acute respiratory infections in Yangon, Myanmar, during the 2024 rainy season.",
+    "source": "Virol J",
+    "pubdate": "2026 Sep 15",
+    "authors": [
+      "Win SMK",
+      "Saito R",
+      "Tamura T",
+      "Ichikawa Y",
+      "Matsuno N",
+      "Kyaw Y",
+      "Setk S",
+      "Aye MM",
+      "Tin HH",
+      "Lwin KW",
+      "Linn AP",
+      "Oo KK",
+      "Mon KL",
+      "Sun Y",
+      "Li J",
+      "Watanabe H"
+    ],
+    "lastauthor": "Watanabe H",
+    "sortfirstauthor": "Win SMK",
+    "journal": "Virology journal",
+    "issn": "",
+    "essn": "1743-422X",
+    "doi": "pii: 278. doi: 10.1186/s12985-026-03304-0",
+    "sortpubdate": "2026/09/15 00:00",
+    "epubdate": "2026 Sep 15"
   }
 ]
