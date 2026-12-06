@@ -7573,7 +7573,7 @@
     "id": "42879082",
     "title": "Monoclonal Antibodies for the Prevention of Respiratory Syncytial Virus in Infants and Children: An Updated Systematic Review and Network Meta-analysis.",
     "source": "Drugs",
-    "pubdate": "2026 Oct 15",
+    "pubdate": "2026 Dec",
     "authors": [
       "Xiong J",
       "Bai C",
@@ -7588,7 +7588,7 @@
     "issn": "0012-6667",
     "essn": "1179-1950",
     "doi": "doi: 10.1007/s40265-026-02395-x",
-    "sortpubdate": "2026/10/15 00:00",
+    "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Oct 15"
   },
   {
@@ -8016,7 +8016,7 @@
     "authors": [
       "Mallah N",
       "Razzini JL",
-      "Giné-V��zquez I",
+      "Giné-Vázquez I",
       "Dacosta-Urbieta AI",
       "Álvarez-Smith C",
       "Rivero-Calle I",
@@ -8311,5 +8311,53 @@
     "doi": "doi: 10.21037/tp-2026-0774",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Nov 11"
+  },
+  {
+    "name": "Nirsevimab effectiveness",
+    "id": "43142739",
+    "title": "Nirsevimab vs Palivizumab for RSV-related hospitalisation prevention in very preterm infants: a French nationwide study.",
+    "source": "Neonatology",
+    "pubdate": "2026 Dec 5",
+    "authors": [
+      "Tréluyer L",
+      "Bertrand M",
+      "Gabet A",
+      "Goraczka S",
+      "Jabagi MJ",
+      "Kolla E",
+      "Olié V",
+      "Rachas A",
+      "Zureik M"
+    ],
+    "lastauthor": "Zureik M",
+    "sortfirstauthor": "Tréluyer L",
+    "journal": "Neonatology",
+    "issn": "1661-7800",
+    "essn": "1661-7819",
+    "doi": "pii: adsag048. doi: 10.1159/neo/adsag048",
+    "sortpubdate": "2026/12/05 00:00",
+    "epubdate": "2026 Dec 5"
+  },
+  {
+    "name": "Nirsevimab effectiveness",
+    "id": "43140861",
+    "title": "Long-acting monoclonal antibodies and maternal RSV vaccination: A public health SWOT analysis of infant RSV prevention strategies - A narrative review.",
+    "source": "Ther Adv Infect Dis",
+    "pubdate": "2026 Jan-Dec",
+    "authors": [
+      "Chiavarini M",
+      "Boccalini S",
+      "Bechini A",
+      "Gironi V",
+      "Bonanni P"
+    ],
+    "lastauthor": "Bonanni P",
+    "sortfirstauthor": "Chiavarini M",
+    "journal": "Therapeutic advances in infectious disease",
+    "issn": "2049-9361",
+    "essn": "2049-937X",
+    "doi": "doi: 10.1177/20499361261507886",
+    "sortpubdate": "2026/11/22 00:00",
+    "epubdate": "2026 Nov 22"
   }
 ]

@@ -116553,7 +116553,7 @@
   {
     "name": "GBD database",
     "id": "43110246",
-    "title": "Changing burden of gastrointestinal cancers in China, 1990-2023: a national comparative analysis of trends, risk factors, and liver cancer etiology.",
+    "title": "Changing burden of gastrointestinal cancers in China, 1990-2023: A national comparative analysis of trends, risk factors, and liver cancer etiology.",
     "source": "Clin Res Hepatol Gastroenterol",
     "pubdate": "2026 Nov 30",
     "authors": [
@@ -117561,5 +117561,140 @@
     "doi": "doi: 10.1007/s00277-026-07247-y",
     "sortpubdate": "2026/09/11 00:00",
     "epubdate": "2026 Sep 11"
+  },
+  {
+    "name": "GBD database",
+    "id": "43142606",
+    "title": "Heart Failure Burden, Trends, and Projections: Insights Into Sex Differences.",
+    "source": "Clin Cardiol",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Cai W",
+      "Yong Y"
+    ],
+    "lastauthor": "Yong Y",
+    "sortfirstauthor": "Cai W",
+    "journal": "Clinical cardiology",
+    "issn": "0160-9289",
+    "essn": "1932-8737",
+    "doi": "pii: e70548. doi: 10.1002/clc.70548",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43142278",
+    "title": "Causal association between body mass index and gout: a Mendelian randomisation study and global disease burden projections to 2050.",
+    "source": "Singapore Med J",
+    "pubdate": "2026 Dec 3",
+    "authors": [
+      "Jiang X",
+      "Shi Q",
+      "Wu C"
+    ],
+    "lastauthor": "Wu C",
+    "sortfirstauthor": "Jiang X",
+    "journal": "Singapore medical journal",
+    "issn": "0037-5675",
+    "essn": "2737-5935",
+    "doi": "doi: 10.4103/singaporemedj.SMJ-2026-040",
+    "sortpubdate": "2026/12/03 00:00",
+    "epubdate": "2026 Dec 3"
+  },
+  {
+    "name": "GBD database",
+    "id": "43141307",
+    "title": "The Burden of Mental Disorders in Kenya: A 33-Year Longitudinal Analysis of the Global Burden of Disease Study (1990-2023).",
+    "source": "Mayo Clin Proc Innov Qual Outcomes",
+    "pubdate": "2027 Feb",
+    "authors": [
+      "Mokaya PO",
+      "Hideg-Feher G"
+    ],
+    "lastauthor": "Hideg-Feher G",
+    "sortfirstauthor": "Mokaya PO",
+    "journal": "Mayo Clinic proceedings. Innovations, quality & outcomes",
+    "issn": "",
+    "essn": "2542-4548",
+    "doi": "doi: 10.1016/j.mayocpiqo.2026.100787",
+    "sortpubdate": "2026/11/25 00:00",
+    "epubdate": "2026 Nov 25"
+  },
+  {
+    "name": "GBD database",
+    "id": "43141018",
+    "title": "Global patterns and trends in head and neck cancer burden from 1990 to 2021.",
+    "source": "iScience",
+    "pubdate": "2026 Dec 22",
+    "authors": [
+      "Wang J",
+      "Shen Y",
+      "Xu C",
+      "Yao J",
+      "Zhou E",
+      "Huang W",
+      "Zhou T",
+      "Lu W",
+      "Jiang S",
+      "Zhu H"
+    ],
+    "lastauthor": "Zhu H",
+    "sortfirstauthor": "Wang J",
+    "journal": "iScience",
+    "issn": "",
+    "essn": "2589-0042",
+    "doi": "doi: 10.1016/j.isci.2026.118328",
+    "sortpubdate": "2026/11/24 00:00",
+    "epubdate": "2026 Nov 24"
+  },
+  {
+    "name": "GBD database",
+    "id": "43140956",
+    "title": "Fatal and Non-Fatal Health Outcomes of Infectious Diarrheal Diseases Among Neonates in Ethiopia from 1990 to 2023: An Analysis of the Global Burden of Disease Study.",
+    "source": "Sage Open Pediatr",
+    "pubdate": "2026 Jan-Dec",
+    "authors": [
+      "Tadesse S",
+      "Cheme MC",
+      "Gelchu M",
+      "Geremew A",
+      "Tefera Ifa M",
+      "Mezmur H",
+      "Gebreyesus A",
+      "Berhe AK",
+      "Gebremichael Gebremeskel T",
+      "Loka Safayi B",
+      "Amare HH",
+      "Korma W"
+    ],
+    "lastauthor": "Korma W",
+    "sortfirstauthor": "Tadesse S",
+    "journal": "Sage open pediatrics",
+    "issn": "",
+    "essn": "3050-2225",
+    "doi": "doi: 10.1177/30502225261493369",
+    "sortpubdate": "2026/10/29 00:00",
+    "epubdate": "2026 Oct 29"
+  },
+  {
+    "name": "GBD database",
+    "id": "43140865",
+    "title": "Epidemiology and burden of musculoskeletal disorders in Asia, 1990-2021: A systematic analysis of the global burden of disease study 2021.",
+    "source": "Ther Adv Musculoskelet Dis",
+    "pubdate": "2026",
+    "authors": [
+      "Qu Y",
+      "Feng L",
+      "Lu J",
+      "Wang J"
+    ],
+    "lastauthor": "Wang J",
+    "sortfirstauthor": "Qu Y",
+    "journal": "Therapeutic advances in musculoskeletal disease",
+    "issn": "1759-720X",
+    "essn": "1759-7218",
+    "doi": "doi: 10.1177/1759720X261497153",
+    "sortpubdate": "2026/10/23 00:00",
+    "epubdate": "2026 Oct 23"
   }
 ]
