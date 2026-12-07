@@ -3923,7 +3923,7 @@
       "Reyes-Pavón D",
       "Leija-Montoya AG",
       "Navarro-Ibarra MJ",
-      "González-Rascón AA",
+      "Gonz��lez-Rascón AA",
       "Mejía-León ME"
     ],
     "lastauthor": "Mejía-León ME",
@@ -5005,5 +5005,30 @@
     "doi": "doi: 10.1186/s12920-026-02443-1",
     "sortpubdate": "2026/08/13 00:00",
     "epubdate": "2026 Aug 13"
+  },
+  {
+    "name": "Vitamin D and respiratory infections",
+    "id": "42966059",
+    "title": "Vitamin D supplementation is associated with reduced requirement for mechanical ventilation in patients with pneumonia: a large-scale, propensity-score-matched retrospective cohort study from MIMIC-IV.",
+    "source": "Nutrition",
+    "pubdate": "2027 Feb",
+    "authors": [
+      "Xiao S",
+      "Qin M",
+      "Lu X",
+      "Song Z",
+      "Zhu H",
+      "Walline JH",
+      "Duan W",
+      "Li Y"
+    ],
+    "lastauthor": "Li Y",
+    "sortfirstauthor": "Xiao S",
+    "journal": "Nutrition (Burbank, Los Angeles County, Calif.)",
+    "issn": "0899-9007",
+    "essn": "1873-1244",
+    "doi": "doi: 10.1016/j.nut.2026.113447",
+    "sortpubdate": "2027/02/01 00:00",
+    "epubdate": "2026 Oct 31"
   }
 ]

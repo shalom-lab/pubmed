@@ -165740,7 +165740,7 @@
   {
     "name": "NHANES",
     "id": "43139195",
-    "title": "Combined Lead and Cadmium Exposure was Associated with Low Bone Mineral Density in Young Adults: A Population-Based NHANES Study and Multi-Omics Mechanistic Investigation in an Animal Model.",
+    "title": "Combined lead and cadmium exposure was associated with low bone mineral density in young adults: A population-based NHANES study and multi-omics mechanistic investigation in an animal model.",
     "source": "Food Chem Toxicol",
     "pubdate": "2026 Dec 4",
     "authors": [
@@ -166528,7 +166528,7 @@
     "sortfirstauthor": "Hernandez M",
     "journal": "Journal of applied statistics",
     "issn": "0266-4763",
-    "essn": "",
+    "essn": "1360-0532",
     "doi": "doi: 10.1080/02664763.2026.2619937",
     "sortpubdate": "2026/01/23 00:00",
     "epubdate": "2026 Jan 23"
@@ -166550,7 +166550,7 @@
     "sortfirstauthor": "Lu Q",
     "journal": "Journal of oral microbiology",
     "issn": "2000-2297",
-    "essn": "",
+    "essn": "2000-2297",
     "doi": "doi: 10.1080/20002297.2026.2772694",
     "sortpubdate": "2026/12/02 00:00",
     "epubdate": "2026 Dec 2"
@@ -166572,7 +166572,7 @@
     "sortfirstauthor": "Ghosh J",
     "journal": "Frontiers in nutrition",
     "issn": "2296-861X",
-    "essn": "",
+    "essn": "2296-861X",
     "doi": "doi: 10.3389/fnut.2026.1982917",
     "sortpubdate": "2026/11/11 00:00",
     "epubdate": "2026 Nov 11"
@@ -166838,5 +166838,90 @@
     "doi": "doi: 10.1186/s12872-026-06652-5",
     "sortpubdate": "2026/09/15 00:00",
     "epubdate": "2026 Sep 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43144533",
+    "title": "The Association Between Diet-Exercise Patterns and Cognitive Function in Older Adults.",
+    "source": "Int J Psychiatry Med",
+    "pubdate": "2026 Dec 6",
+    "authors": [
+      "Gao Y",
+      "Yang C"
+    ],
+    "lastauthor": "Yang C",
+    "sortfirstauthor": "Gao Y",
+    "journal": "International journal of psychiatry in medicine",
+    "issn": "0091-2174",
+    "essn": "1541-3527",
+    "doi": "doi: 10.1177/00912174261515654",
+    "sortpubdate": "2026/12/06 00:00",
+    "epubdate": "2026 Dec 6"
+  },
+  {
+    "name": "NHANES",
+    "id": "43144231",
+    "title": "Carvedilol Versus Metoprolol Use and Hyperkalemia in Adults With Reduced Kidney Function.",
+    "source": "J Clin Med Res",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Huang BB",
+      "Xu H"
+    ],
+    "lastauthor": "Xu H",
+    "sortfirstauthor": "Huang BB",
+    "journal": "Journal of clinical medicine research",
+    "issn": "1918-3003",
+    "essn": "1918-3011",
+    "doi": "doi: 10.14740/jocmr6735",
+    "sortpubdate": "2026/11/27 00:00",
+    "epubdate": "2026 Nov 27"
+  },
+  {
+    "name": "NHANES",
+    "id": "43143538",
+    "title": "Association of BMI change patterns with 10-year hypertension prevalence: a retrospective analysis of NHANES 2007-2018.",
+    "source": "Intern Emerg Med",
+    "pubdate": "2026 Dec 5",
+    "authors": [
+      "Zou H",
+      "Jiang M",
+      "Wang C",
+      "Sun W",
+      "Zhang H",
+      "Kong X",
+      "Zou H"
+    ],
+    "lastauthor": "Zou H",
+    "sortfirstauthor": "Zou H",
+    "journal": "Internal and emergency medicine",
+    "issn": "1828-0447",
+    "essn": "1970-9366",
+    "doi": "doi: 10.1007/s11739-026-04618-1",
+    "sortpubdate": "2026/12/05 00:00",
+    "epubdate": "2026 Dec 5"
+  },
+  {
+    "name": "NHANES",
+    "id": "43143516",
+    "title": "Higher-normal serum sodium is associated with older biological age in young and middle-aged adults: evidence from general healthcare medical records and NHANES.",
+    "source": "Geroscience",
+    "pubdate": "2026 Dec 5",
+    "authors": [
+      "Rabinowitz J",
+      "Green O",
+      "Kwon D",
+      "Burak N",
+      "Darawshi M",
+      "Belsky DW"
+    ],
+    "lastauthor": "Belsky DW",
+    "sortfirstauthor": "Rabinowitz J",
+    "journal": "GeroScience",
+    "issn": "",
+    "essn": "2509-2723",
+    "doi": "doi: 10.1007/s11357-026-02705-x",
+    "sortpubdate": "2026/12/05 00:00",
+    "epubdate": "2026 Dec 5"
   }
 ]

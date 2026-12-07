@@ -478957,7 +478957,7 @@
     "sortfirstauthor": "Cai W",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-2070",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 30"
@@ -478982,7 +478982,7 @@
     "sortfirstauthor": "Li J",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-2439",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 22"
@@ -479005,7 +479005,7 @@
     "sortfirstauthor": "Li J",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-3266",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Nov 23"
@@ -479038,7 +479038,7 @@
     "sortfirstauthor": "Deng Z",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-1862",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 29"
@@ -479063,7 +479063,7 @@
     "sortfirstauthor": "Zhuang J",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-2346",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 22"
@@ -479116,7 +479116,7 @@
     "sortfirstauthor": "Wang T",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-2254",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 30"
@@ -479138,7 +479138,7 @@
     "sortfirstauthor": "Xu Q",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-3168",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Nov 17"
@@ -479180,7 +479180,7 @@
     "sortfirstauthor": "Guo L",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-1423",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 28"
@@ -479201,7 +479201,7 @@
     "sortfirstauthor": "Xu S",
     "journal": "Journal of thoracic disease",
     "issn": "2072-1439",
-    "essn": "",
+    "essn": "2077-6624",
     "doi": "doi: 10.21037/jtd-2026-1975",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Oct 22"
@@ -479942,5 +479942,158 @@
     "doi": "doi: 10.1177/03000605261510897",
     "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Dec 4"
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43144999",
+    "title": "Association of human leukocyte antigen HLA class II variation with red blood cell alloantibody responsiveness in multiply transfused patients with hematologic diseases.",
+    "source": "Transfus Med",
+    "pubdate": "2026 Dec 6",
+    "authors": [
+      "Song W",
+      "Yu W",
+      "Bai S",
+      "Shao L",
+      "Zhou S",
+      "Liang X"
+    ],
+    "lastauthor": "Liang X",
+    "sortfirstauthor": "Song W",
+    "journal": "Transfusion medicine (Oxford, England)",
+    "issn": "0958-7578",
+    "essn": "1365-3148",
+    "doi": "doi: 10.1111/tme.70157",
+    "sortpubdate": "2026/12/06 00:00",
+    "epubdate": "2026 Dec 6"
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43144856",
+    "title": "[Research progress on the application of machine learning in predicting complications and mortality in burn patients].",
+    "source": "Zhonghua Shao Shang Yu Chuang Mian Xiu Fu Za Zhi",
+    "pubdate": "2026 Nov 20",
+    "authors": [
+      "Liu YX",
+      "Zhao C",
+      "Tu XY",
+      "Jiang JJ",
+      "Li Q",
+      "Chen HQ",
+      "Lu FC",
+      "Wang LZ"
+    ],
+    "lastauthor": "Wang LZ",
+    "sortfirstauthor": "Liu YX",
+    "journal": "Zhonghua shao shang yu chuang mian xiu fu za zhi",
+    "issn": "2097-1109",
+    "essn": "",
+    "doi": "doi: 10.3760/cma.j.cn501225-20260527-00214",
+    "sortpubdate": "2026/11/20 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43144566",
+    "title": "Cystatin C-Based eGFR and Incident Stroke in Non-Obese Chinese Adults With Preserved Creatinine-Based eGFR.",
+    "source": "Blood Press",
+    "pubdate": "2026 Dec 6",
+    "authors": [
+      "Li Y"
+    ],
+    "lastauthor": "Li Y",
+    "sortfirstauthor": "Li Y",
+    "journal": "Blood pressure",
+    "issn": "0803-7051",
+    "essn": "1651-1999",
+    "doi": "doi: 10.1080/08037051.2026.2753384",
+    "sortpubdate": "2026/12/06 00:00",
+    "epubdate": "2026 Dec 6"
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43144197",
+    "title": "Development and Internal Validation of a Nomogram for Early Postoperative Prediction of Pain Catastrophizing After Inpatient Benign Anorectal Surgery: A Single-Center Prospective Cohort Study.",
+    "source": "J Pain Res",
+    "pubdate": "2026",
+    "authors": [
+      "Chen X",
+      "Zhu X",
+      "Zhang F"
+    ],
+    "lastauthor": "Zhang F",
+    "sortfirstauthor": "Chen X",
+    "journal": "Journal of pain research",
+    "issn": "1178-7090",
+    "essn": "1178-7090",
+    "doi": "doi: 10.2147/JPR.S652102",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": "2026 Dec 1"
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43144159",
+    "title": "Development and Internal Validation of the LASS-4 Admission Laboratory Model for Predicting in-Hospital Sepsis in Patients with Pyogenic Liver Abscess.",
+    "source": "Int J Gen Med",
+    "pubdate": "2026",
+    "authors": [
+      "Zhang B",
+      "Pang Y",
+      "Liu D",
+      "Wang G",
+      "Liu K"
+    ],
+    "lastauthor": "Liu K",
+    "sortfirstauthor": "Zhang B",
+    "journal": "International journal of general medicine",
+    "issn": "1178-7074",
+    "essn": "1178-7074",
+    "doi": "doi: 10.2147/IJGM.S648157",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": "2026 Dec 1"
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43143720",
+    "title": "Radiomics in hepatocellular carcinoma from diagnosis to personalized management: a narrative review.",
+    "source": "Transl Gastroenterol Hepatol",
+    "pubdate": "2026",
+    "authors": [
+      "Chen B",
+      "Zhou T",
+      "Chen X",
+      "Pan C",
+      "Yang Z",
+      "Hao J",
+      "Zhang G"
+    ],
+    "lastauthor": "Zhang G",
+    "sortfirstauthor": "Chen B",
+    "journal": "Translational gastroenterology and hepatology",
+    "issn": "",
+    "essn": "2415-1289",
+    "doi": "doi: 10.21037/tgh-2026-0110",
+    "sortpubdate": "2026/09/28 00:00",
+    "epubdate": "2026 Sep 28"
+  },
+  {
+    "name": "Clinical prediction models",
+    "id": "43143559",
+    "title": "Identification and validation of a neddylation-related gene signature for predicting prognosis and treatment response in acute myeloid leukemia.",
+    "source": "Hematology",
+    "pubdate": "2026 Dec 31",
+    "authors": [
+      "Yao T",
+      "An M",
+      "Li J",
+      "Chen F"
+    ],
+    "lastauthor": "Chen F",
+    "sortfirstauthor": "Yao T",
+    "journal": "Hematology (Amsterdam, Netherlands)",
+    "issn": "1024-5332",
+    "essn": "1607-8454",
+    "doi": "doi: 10.1080/16078454.2026.2772682",
+    "sortpubdate": "2026/12/31 00:00",
+    "epubdate": "2026 Dec 5"
   }
 ]
