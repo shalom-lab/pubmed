@@ -3923,7 +3923,7 @@
       "Reyes-Pavón D",
       "Leija-Montoya AG",
       "Navarro-Ibarra MJ",
-      "Gonz��lez-Rascón AA",
+      "González-Rascón AA",
       "Mejía-León ME"
     ],
     "lastauthor": "Mejía-León ME",
@@ -5030,5 +5030,37 @@
     "doi": "doi: 10.1016/j.nut.2026.113447",
     "sortpubdate": "2027/02/01 00:00",
     "epubdate": "2026 Oct 31"
+  },
+  {
+    "name": "Vitamin D and respiratory infections",
+    "id": "42862263",
+    "title": "VITALITY - a longitudinal cohort established to assess the role of postnatal vitamin D supplementation in atopic disease and immune health.",
+    "source": "Eur J Epidemiol",
+    "pubdate": "2026 Nov",
+    "authors": [
+      "Eckert JK",
+      "Walsh A",
+      "Young A",
+      "Parker KM",
+      "Odoi A",
+      "Zannino D",
+      "Dawes K",
+      "Koplin JJ",
+      "Peters RL",
+      "Lee KJ",
+      "Saffery R",
+      "Dharmage SC",
+      "Allen KJ",
+      "Perrett KP",
+      "VITALITY Team"
+    ],
+    "lastauthor": "Perrett KP",
+    "sortfirstauthor": "Eckert JK",
+    "journal": "European journal of epidemiology",
+    "issn": "0393-2990",
+    "essn": "1573-7284",
+    "doi": "doi: 10.1007/s10654-026-01437-8",
+    "sortpubdate": "2026/11/01 00:00",
+    "epubdate": "2026 Oct 12"
   }
 ]

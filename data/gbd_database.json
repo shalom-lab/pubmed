@@ -116732,9 +116732,9 @@
   {
     "name": "GBD database",
     "id": "43122638",
-    "title": "Effective and efficient arterial hypertension screening in sub-saharan africa.",
+    "title": "Effective and efficient arterial hypertension screening in sub-Saharan Africa.",
     "source": "Expert Rev Cardiovasc Ther",
-    "pubdate": "2026 Dec 2",
+    "pubdate": "2026 Dec 7",
     "authors": [
       "Mocumbi A",
       "Chemane D",
@@ -116747,8 +116747,8 @@
     "issn": "1477-9072",
     "essn": "1744-8344",
     "doi": "doi: 10.1080/14779072.2026.2772705",
-    "sortpubdate": "2026/12/02 00:00",
-    "epubdate": "2026 Dec 2"
+    "sortpubdate": "2026/12/07 00:00",
+    "epubdate": "2026 Dec 7"
   },
   {
     "name": "GBD database",
@@ -117797,6 +117797,148 @@
     "issn": "",
     "essn": "2049-9957",
     "doi": "pii: 121. doi: 10.1186/s40249-026-01525-7",
+    "sortpubdate": "2026/12/05 00:00",
+    "epubdate": "2026 Dec 5"
+  },
+  {
+    "name": "GBD database",
+    "id": "43148590",
+    "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023.",
+    "source": "Lancet Rheumatol",
+    "pubdate": "2026 Dec 7",
+    "authors": [
+      "GBD 2023 Low Back Pain Collaborators"
+    ],
+    "lastauthor": "GBD 2023 Low Back Pain Collaborators",
+    "sortfirstauthor": "GBD 2023 Low Back Pain Collaborators",
+    "journal": "The Lancet. Rheumatology",
+    "issn": "",
+    "essn": "2665-9913",
+    "doi": "pii: S2665-9913(26)00281-X. doi: 10.1016/S2665-9913(26)00281-X",
+    "sortpubdate": "2026/12/07 00:00",
+    "epubdate": "2026 Dec 7"
+  },
+  {
+    "name": "GBD database",
+    "id": "43147119",
+    "title": "Current concepts in knee osteoarthritis: Part 1-Global burden, sociodemographic impact and early diagnosis.",
+    "source": "Knee Surg Sports Traumatol Arthrosc",
+    "pubdate": "2026 Dec 7",
+    "authors": [
+      "Giorgino R",
+      "Lettner J",
+      "Królikowska A",
+      "Canata GL",
+      "Ostojic M",
+      "Lustig S",
+      "Ramadanov N",
+      "Kayaalp ME",
+      "Becker R",
+      "Hirschmann MT",
+      "Prill R"
+    ],
+    "lastauthor": "Prill R",
+    "sortfirstauthor": "Giorgino R",
+    "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "issn": "0942-2056",
+    "essn": "1433-7347",
+    "doi": "doi: 10.1002/ksa.70731",
+    "sortpubdate": "2026/12/07 00:00",
+    "epubdate": "2026 Dec 7"
+  },
+  {
+    "name": "GBD database",
+    "id": "43146573",
+    "title": "Cancer Burden in 18 Pacific Island Countries and Territories From 1990 to 2021: Trends, Socio-Demographic Associations, and Age-Period-Cohort Analysis From the Global Burden of Disease Study 2021.",
+    "source": "Cancer Control",
+    "pubdate": "2026 Jan-Dec",
+    "authors": [
+      "Niu T",
+      "Liu X",
+      "Xu R",
+      "Xu W",
+      "Jiang Y"
+    ],
+    "lastauthor": "Jiang Y",
+    "sortfirstauthor": "Niu T",
+    "journal": "Cancer control : journal of the Moffitt Cancer Center",
+    "issn": "1073-2748",
+    "essn": "1526-2359",
+    "doi": "doi: 10.1177/10732748261510377",
+    "sortpubdate": "2026/01/01 00:00",
+    "epubdate": "2026 Dec 7"
+  },
+  {
+    "name": "GBD database",
+    "id": "43146282",
+    "title": "Burden of Non-Melanoma Skin Cancer in Asia, 1990-2023: A Systematic Analysis for the Global Burden of Disease Study 2023 with Projections for East Asia to 2050.",
+    "source": "Clin Cosmet Investig Dermatol",
+    "pubdate": "2026",
+    "authors": [
+      "Li T",
+      "Pan Y",
+      "Lv R",
+      "Liu T",
+      "Fang Q",
+      "Zhao Z",
+      "Cai H"
+    ],
+    "lastauthor": "Cai H",
+    "sortfirstauthor": "Li T",
+    "journal": "Clinical, cosmetic and investigational dermatology",
+    "issn": "1178-7015",
+    "essn": "1178-7015",
+    "doi": "doi: 10.2147/CCID.S657401",
+    "sortpubdate": "2026/12/02 00:00",
+    "epubdate": "2026 Dec 2"
+  },
+  {
+    "name": "GBD database",
+    "id": "43146228",
+    "title": "Global Burden of Leukaemia and Multiple Myeloma in Women Aged 55 years and Older, 1990-2021, with Projections to 2040: Findings from the Global Burden of Disease Study 2021.",
+    "source": "Int J Womens Health",
+    "pubdate": "2026",
+    "authors": [
+      "Zhang F",
+      "Zhu Y",
+      "Huang Y",
+      "Yang M"
+    ],
+    "lastauthor": "Yang M",
+    "sortfirstauthor": "Zhang F",
+    "journal": "International journal of women's health",
+    "issn": "1179-1411",
+    "essn": "1179-1411",
+    "doi": "doi: 10.2147/IJWH.S642962",
+    "sortpubdate": "2026/12/02 00:00",
+    "epubdate": "2026 Dec 2"
+  },
+  {
+    "name": "GBD database",
+    "id": "43143555",
+    "title": "National and subnational burden of HIV/AIDS in China, 1990-2023: long-term trends, regional disparities, and projections.",
+    "source": "Infect Dis Poverty",
+    "pubdate": "2026 Dec 5",
+    "authors": [
+      "Zhang SX",
+      "Lin XY",
+      "Yan PJ",
+      "Lv WW",
+      "Yang H",
+      "Qin Y",
+      "Qi JL",
+      "Zheng JX",
+      "Li XJ",
+      "Du LW",
+      "Wang JC",
+      "Jiang H"
+    ],
+    "lastauthor": "Jiang H",
+    "sortfirstauthor": "Zhang SX",
+    "journal": "Infectious diseases of poverty",
+    "issn": "2095-5162",
+    "essn": "2049-9957",
+    "doi": "doi: 10.1186/s40249-026-01525-7",
     "sortpubdate": "2026/12/05 00:00",
     "epubdate": "2026 Dec 5"
   }

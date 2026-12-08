@@ -9812,7 +9812,7 @@
     "id": "42833395",
     "title": "Plasmonic biosensor platforms for next-generation personalized medical diagnostics.",
     "source": "Drug Discov Today",
-    "pubdate": "2026 Oct 5",
+    "pubdate": "2026 Dec",
     "authors": [
       "Kashyap R",
       "Kar RK"
@@ -9823,7 +9823,7 @@
     "issn": "1359-6446",
     "essn": "1878-5832",
     "doi": "doi: 10.1016/j.drudis.2026.104825",
-    "sortpubdate": "2026/10/05 00:00",
+    "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Oct 5"
   },
   {
@@ -11105,5 +11105,55 @@
     "doi": "doi: 10.3389/fpubh.2026.1920752",
     "sortpubdate": "2026/11/18 00:00",
     "epubdate": "2026 Nov 18"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43148884",
+    "title": "Global Genetic Connectivity Network Dynamics of RSV-A and RSV-B (2010-2024): A Multi-Country Mutation Network Analysis with Machine Learning and GAM.",
+    "source": "Virol Sin",
+    "pubdate": "2026 Dec 7",
+    "authors": [
+      "Wang C",
+      "Yang J",
+      "Long H",
+      "Li M",
+      "Liu Y",
+      "Wu X",
+      "Du X",
+      "Liu X"
+    ],
+    "lastauthor": "Liu X",
+    "sortfirstauthor": "Wang C",
+    "journal": "Virologica Sinica",
+    "issn": "",
+    "essn": "1995-820X",
+    "doi": "pii: S1995-820X(26)00215-4. doi: 10.1016/j.virs.2026.11.020",
+    "sortpubdate": "2026/12/07 00:00",
+    "epubdate": "2026 Dec 7"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43146132",
+    "title": "Immune checkpoint modulation beyond cancer: a conceptual framework for small-molecule host-directed antiviral therapy.",
+    "source": "Front Microbiol",
+    "pubdate": "2026",
+    "authors": [
+      "Tian X",
+      "Gao S",
+      "Dou Y",
+      "Cui J",
+      "Li M",
+      "Yang R",
+      "Wang W",
+      "Hui X"
+    ],
+    "lastauthor": "Hui X",
+    "sortfirstauthor": "Tian X",
+    "journal": "Frontiers in microbiology",
+    "issn": "1664-302X",
+    "essn": "1664-302X",
+    "doi": "doi: 10.3389/fmicb.2026.2023654",
+    "sortpubdate": "2026/11/23 00:00",
+    "epubdate": "2026 Nov 23"
   }
 ]
