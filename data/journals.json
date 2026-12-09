@@ -10260,7 +10260,8 @@
   {
     "source": "Allergy Asthma Immunol Res",
     "journal": "Allergy, asthma & immunology research",
-    "issn": "2092-7355"
+    "issn": "2092-7355",
+    "essn": "2092-7363"
   },
   {
     "source": "Lung Cancer Manag",
@@ -17735,5 +17736,23 @@
     "journal": "Artificial organs",
     "issn": "0160-564X",
     "essn": "1525-1594"
+  },
+  {
+    "source": "Virulence",
+    "journal": "Virulence",
+    "issn": "2150-5594",
+    "essn": "2150-5608"
+  },
+  {
+    "source": "Tissue Eng Part B Rev",
+    "journal": "Tissue engineering. Part B, Reviews",
+    "issn": "1937-3368",
+    "essn": "1937-3376"
+  },
+  {
+    "source": "Am J Physiol Gastrointest Liver Physiol",
+    "journal": "American journal of physiology. Gastrointestinal and liver physiology",
+    "issn": "0193-1857",
+    "essn": "1522-1547"
   }
 ]
