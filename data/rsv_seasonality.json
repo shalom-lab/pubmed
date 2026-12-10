@@ -12480,7 +12480,7 @@
     "id": "43025374",
     "title": "Incidence, shedding, and transmission of common respiratory viruses: data from a prospective, longitudinal, household cohort study in the Gambia from March 2021-June 2022.",
     "source": "EBioMedicine",
-    "pubdate": "2026 Nov 13",
+    "pubdate": "2026 Dec",
     "authors": [
       "Jarju S",
       "Wenlock R",
@@ -12513,7 +12513,7 @@
     "issn": "",
     "essn": "2352-3964",
     "doi": "doi: 10.1016/j.ebiom.2026.106554",
-    "sortpubdate": "2026/11/13 00:00",
+    "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Nov 13"
   },
   {
@@ -13439,5 +13439,49 @@
     "doi": "doi: 10.1001/jamanetworkopen.2026.47924",
     "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Dec 1"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43160639",
+    "title": "Ten-year trends of respiratory viruses identified through analysis of specimens submitted from pediatric and internal medical clinics designated as sentinel medical institutions.",
+    "source": "J Infect Chemother",
+    "pubdate": "2026 Dec 9",
+    "authors": [
+      "Seno T",
+      "Kondo A",
+      "Sakamoto M",
+      "Ochiai H",
+      "Ubukata K",
+      "Nakamura S"
+    ],
+    "lastauthor": "Nakamura S",
+    "sortfirstauthor": "Seno T",
+    "journal": "Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy",
+    "issn": "1341-321X",
+    "essn": "1437-7780",
+    "doi": "doi: 10.1016/j.jiac.2026.103143",
+    "sortpubdate": "2026/12/09 00:00",
+    "epubdate": "2026 Dec 9"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "42895936",
+    "title": "Prevalence of respiratory viruses among pilgrims in Saudi Arabia during the Hajj 2026: a cross-sectional study.",
+    "source": "J Travel Med",
+    "pubdate": "2026 Dec 9",
+    "authors": [
+      "Alshahrani NZ",
+      "Albeshry AM",
+      "Awan Z",
+      "Rashid H"
+    ],
+    "lastauthor": "Rashid H",
+    "sortfirstauthor": "Alshahrani NZ",
+    "journal": "Journal of travel medicine",
+    "issn": "1195-1982",
+    "essn": "1708-8305",
+    "doi": "doi: 10.1093/jtm/taag093",
+    "sortpubdate": "2026/12/09 00:00",
+    "epubdate": ""
   }
 ]
