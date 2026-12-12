@@ -13483,5 +13483,31 @@
     "doi": "doi: 10.1093/jtm/taag093",
     "sortpubdate": "2026/12/09 00:00",
     "epubdate": ""
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43173396",
+    "title": "Epidemiology and clinical patterns of human bocavirus coinfections: a systematic review and meta-analysis.",
+    "source": "BMC Infect Dis",
+    "pubdate": "2026 Sep 22",
+    "authors": [
+      "Dong S",
+      "Mei H",
+      "Tan B",
+      "Ren H",
+      "Xu Y",
+      "Yang D",
+      "Dai Q",
+      "Ji M",
+      "Dai G"
+    ],
+    "lastauthor": "Dai G",
+    "sortfirstauthor": "Dong S",
+    "journal": "BMC infectious diseases",
+    "issn": "",
+    "essn": "1471-2334",
+    "doi": "pii: 2229. doi: 10.1186/s12879-026-14478-x",
+    "sortpubdate": "2026/09/22 00:00",
+    "epubdate": "2026 Sep 22"
   }
 ]
