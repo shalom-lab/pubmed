@@ -13402,6 +13402,7 @@
   {
     "source": "J R Soc Interface",
     "journal": "Journal of the Royal Society, Interface",
+    "issn": "1742-5689",
     "essn": "1742-5662"
   },
   {
@@ -17877,5 +17878,27 @@
     "source": "Transl Neurodegener",
     "journal": "Translational neurodegeneration",
     "issn": "2047-9158"
+  },
+  {
+    "source": "Respiration",
+    "journal": "Respiration; international review of thoracic diseases",
+    "issn": "0025-7931",
+    "essn": "1423-0356"
+  },
+  {
+    "source": "J Anesth Analg Crit Care",
+    "journal": "Journal of anesthesia, analgesia and critical care",
+    "essn": "2731-3786"
+  },
+  {
+    "source": "Stem Cell Res Ther",
+    "journal": "Stem cell research & therapy",
+    "essn": "1757-6512"
+  },
+  {
+    "source": "Eur Addict Res",
+    "journal": "European addiction research",
+    "issn": "1022-6877",
+    "essn": "1421-9891"
   }
 ]

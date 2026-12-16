@@ -169687,7 +169687,7 @@
     "sortfirstauthor": "Yang Z",
     "journal": "Frontiers in endocrinology",
     "issn": "1664-2392",
-    "essn": "",
+    "essn": "1664-2392",
     "doi": "doi: 10.3389/fendo.2026.2018372",
     "sortpubdate": "2026/11/30 00:00",
     "epubdate": "2026 Nov 30"
@@ -169893,5 +169893,183 @@
     "doi": "doi: 10.1186/s12889-026-29679-x",
     "sortpubdate": "2026/10/06 00:00",
     "epubdate": "2026 Oct 6"
+  },
+  {
+    "name": "NHANES",
+    "id": "43194202",
+    "title": "Association between dietary vitamin B6 intake and total bone mineral density in adolescents: a cross-sectional study of NHANES 2011-2018.",
+    "source": "BMC Nutr",
+    "pubdate": "2026 Sep 26",
+    "authors": [
+      "Lv P",
+      "Wei S",
+      "Bai J",
+      "Zhang C",
+      "Li L",
+      "Chang J"
+    ],
+    "lastauthor": "Chang J",
+    "sortfirstauthor": "Lv P",
+    "journal": "BMC nutrition",
+    "issn": "",
+    "essn": "2055-0928",
+    "doi": "pii: 272. doi: 10.1186/s40795-026-01494-y",
+    "sortpubdate": "2026/09/26 00:00",
+    "epubdate": "2026 Sep 26"
+  },
+  {
+    "name": "NHANES",
+    "id": "43194073",
+    "title": "Smoking-associated cadmium activates MAPK9/JNK2 to drive neuronal mitochondrial dysfunction and APP protein accumulation in Alzheimer's disease.",
+    "source": "J Transl Med",
+    "pubdate": "2026 Nov 3",
+    "authors": [
+      "Peng Y",
+      "Zhou H",
+      "Guo M",
+      "Wang L",
+      "Li B",
+      "Zhang A",
+      "Tang Z",
+      "Xiao Y",
+      "Luo C",
+      "Qi X"
+    ],
+    "lastauthor": "Qi X",
+    "sortfirstauthor": "Peng Y",
+    "journal": "Journal of translational medicine",
+    "issn": "",
+    "essn": "1479-5876",
+    "doi": "doi: 10.1186/s12967-026-09105-x",
+    "sortpubdate": "2026/11/03 00:00",
+    "epubdate": "2026 Nov 3"
+  },
+  {
+    "name": "NHANES",
+    "id": "43194041",
+    "title": "Pregnancy-associated unmet dental care need despite lower unmet general care need: evidence of a dental-specific gap from two national surveys.",
+    "source": "BMC Oral Health",
+    "pubdate": "2026 Sep 25",
+    "authors": [
+      "Kim SJ",
+      "Cho HJ"
+    ],
+    "lastauthor": "Cho HJ",
+    "sortfirstauthor": "Kim SJ",
+    "journal": "BMC oral health",
+    "issn": "",
+    "essn": "1472-6831",
+    "doi": "doi: 10.1186/s12903-026-10021-1",
+    "sortpubdate": "2026/09/25 00:00",
+    "epubdate": "2026 Sep 25"
+  },
+  {
+    "name": "NHANES",
+    "id": "43193365",
+    "title": "Dietary Index for Gut Microbiota and Human Health: A Scoping Review and Critical Appraisal of Emerging Evidence.",
+    "source": "Nutr Rev",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Li DR",
+      "Wang L",
+      "Qin X",
+      "Gong TT",
+      "Wu QJ"
+    ],
+    "lastauthor": "Wu QJ",
+    "sortfirstauthor": "Li DR",
+    "journal": "Nutrition reviews",
+    "issn": "0029-6643",
+    "essn": "1753-4887",
+    "doi": "pii: nuag178. doi: 10.1093/nutrit/nuag178",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43192854",
+    "title": "Association and Predictive Value of the Endothelial Activation and Stress Index for Mortality Among US Cancer Survivors: A Population-Based Study Using NHANES.",
+    "source": "Am J Med Sci",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Liu M",
+      "Yu L",
+      "Ma Z",
+      "Kong L",
+      "An Z",
+      "Yu M",
+      "Tian X"
+    ],
+    "lastauthor": "Tian X",
+    "sortfirstauthor": "Liu M",
+    "journal": "The American journal of the medical sciences",
+    "issn": "0002-9629",
+    "essn": "1538-2990",
+    "doi": "pii: S0002-9629(26)00498-2. doi: 10.1016/j.amjms.2026.12.007",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43192707",
+    "title": "Non-traditional lipid-obesity parameters and incident and prevalent stroke in middle-aged and older adults: Prospective CHARLS and cross-sectional NHANES analyses.",
+    "source": "J Adv Res",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Deng W",
+      "Lu Z",
+      "Fan Y",
+      "Chan W",
+      "Li L",
+      "Tang H"
+    ],
+    "lastauthor": "Tang H",
+    "sortfirstauthor": "Deng W",
+    "journal": "Journal of advanced research",
+    "issn": "",
+    "essn": "2090-1224",
+    "doi": "pii: S2090-1232(26)01003-9. doi: 10.1016/j.jare.2026.12.005",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43192536",
+    "title": "A Representative Anthropometric Dataset for U.S. Children and Youth Including Race/Ethnicity.",
+    "source": "Hum Factors",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Parkinson MB",
+      "Reed MP"
+    ],
+    "lastauthor": "Reed MP",
+    "sortfirstauthor": "Parkinson MB",
+    "journal": "Human factors",
+    "issn": "0018-7208",
+    "essn": "1547-8181",
+    "doi": "doi: 10.1177/00187208261514080",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43191483",
+    "title": "Body Roundness Index and Cardiometabolic Outcomes in Two Population-Based Cohorts: A Cross-Sectional Analysis With Mediation Decomposition.",
+    "source": "Kaohsiung J Med Sci",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Xie WJ",
+      "Cheng HJ",
+      "Chen QX",
+      "Zhang P"
+    ],
+    "lastauthor": "Zhang P",
+    "sortfirstauthor": "Xie WJ",
+    "journal": "The Kaohsiung journal of medical sciences",
+    "issn": "1607-551X",
+    "essn": "2410-8650",
+    "doi": "pii: e70334. doi: 10.1002/kjm2.70334",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
   }
 ]

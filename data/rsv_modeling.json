@@ -10495,7 +10495,7 @@
     "id": "42988209",
     "title": "Human metapneumovirus-associated ARI hospitalisation rates in comparison to respiratory syncytial virus and influenza in eastern China, 2020-2024: a time-series analysis.",
     "source": "Int J Infect Dis",
-    "pubdate": "2026 Nov 5",
+    "pubdate": "2027 Jan",
     "authors": [
       "Lu M",
       "Qiao M",
@@ -10510,7 +10510,7 @@
     "issn": "1201-9712",
     "essn": "1878-3511",
     "doi": "doi: 10.1016/j.ijid.2026.109235",
-    "sortpubdate": "2026/11/05 00:00",
+    "sortpubdate": "2027/01/01 00:00",
     "epubdate": "2026 Nov 5"
   },
   {
@@ -11192,5 +11192,67 @@
     "doi": "doi: 10.2147/JIR.S546311",
     "sortpubdate": "2026/12/08 00:00",
     "epubdate": "2026 Dec 8"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43194397",
+    "title": "[Real-world effectiveness of nirsevimab against RSV-related lower respiratory tract infections among infants in Shanghai City from 2024 to 2025].",
+    "source": "Zhonghua Yu Fang Yi Xue Za Zhi",
+    "pubdate": "2026 Dec 16",
+    "authors": [
+      "Liao YT",
+      "Xue YT",
+      "Guo X",
+      "Huang ZY",
+      "Hu XW",
+      "Yang SF",
+      "Li J",
+      "Qiu J",
+      "Huang F",
+      "Xu L",
+      "Sun XD"
+    ],
+    "lastauthor": "Sun XD",
+    "sortfirstauthor": "Liao YT",
+    "journal": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+    "issn": "0253-9624",
+    "essn": "",
+    "doi": "doi: 10.3760/cma.j.cn112150-20260806-00676",
+    "sortpubdate": "2026/12/16 00:00",
+    "epubdate": "2026 Dec 16"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43192911",
+    "title": "Winter forecasting of respiratory viruses in Victoria Australia.",
+    "source": "J R Soc Interface",
+    "pubdate": "2026 Dec 1",
+    "authors": [
+      "Henderson AS",
+      "Moss R",
+      "Adekunle AI",
+      "Ye Z",
+      "O'Hara-Wild M",
+      "Eales O",
+      "Senior KL",
+      "Tobin RJ",
+      "Windecker SM",
+      "Golding N",
+      "Strachan J",
+      "Robinson EJ",
+      "Hyndman RJ",
+      "Dawson P",
+      "McCaw JM",
+      "McBryde ES",
+      "Shearer FM"
+    ],
+    "lastauthor": "Shearer FM",
+    "sortfirstauthor": "Henderson AS",
+    "journal": "Journal of the Royal Society, Interface",
+    "issn": "1742-5689",
+    "essn": "1742-5662",
+    "doi": "doi: 10.1098/rsif.2026.0440",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
   }
 ]

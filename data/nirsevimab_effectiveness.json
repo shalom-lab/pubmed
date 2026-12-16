@@ -7599,7 +7599,7 @@
     "pubdate": "2026 Oct 8",
     "authors": [
       "Monge S",
-      "Nú��ez O",
+      "Núñez O",
       "Pastor-Barriuso R",
       "On Behalf Of The Nirsevimab Effectiveness Study Collaborators"
     ],
@@ -7860,7 +7860,7 @@
     "id": "42998875",
     "title": "Public health impact of universal nirsevimab prophylaxis: a multicenter study on the reduction of RSV hospitalizations in infants in Tuscany, Italy.",
     "source": "Int J Infect Dis",
-    "pubdate": "2026 Nov 7",
+    "pubdate": "2027 Jan",
     "authors": [
       "Nieddu F",
       "Vignoli M",
@@ -7921,7 +7921,7 @@
     "issn": "1201-9712",
     "essn": "1878-3511",
     "doi": "doi: 10.1016/j.ijid.2026.109240",
-    "sortpubdate": "2026/11/07 00:00",
+    "sortpubdate": "2027/01/01 00:00",
     "epubdate": "2026 Nov 7"
   },
   {
@@ -8484,5 +8484,63 @@
     "doi": "doi: 10.3389/fped.2026.1975543",
     "sortpubdate": "2026/11/25 00:00",
     "epubdate": "2026 Nov 25"
+  },
+  {
+    "name": "Nirsevimab effectiveness",
+    "id": "43194697",
+    "title": "Effectiveness of Nirsevimab in High-Risk Children Under 24 Months for Prevention of Respiratory Syncytial Virus Infection: A Systematic Review and Meta-Analysis.",
+    "source": "J Korean Med Sci",
+    "pubdate": "2026 Dec 14",
+    "authors": [
+      "Kim YK",
+      "Bolormaa E",
+      "Choi UY",
+      "Kang HM",
+      "Kang JM",
+      "Choi JS",
+      "Yun KW",
+      "Kwak BO",
+      "Choe SA",
+      "Choe YJ",
+      "Lee J",
+      "Choi SH",
+      "Kim YK"
+    ],
+    "lastauthor": "Kim YK",
+    "sortfirstauthor": "Kim YK",
+    "journal": "Journal of Korean medical science",
+    "issn": "1011-8934",
+    "essn": "1598-6357",
+    "doi": "doi: 10.3346/jkms.2026.41.e317",
+    "sortpubdate": "2026/12/14 00:00",
+    "epubdate": "2026 Dec 14"
+  },
+  {
+    "name": "Nirsevimab effectiveness",
+    "id": "43194397",
+    "title": "[Real-world effectiveness of nirsevimab against RSV-related lower respiratory tract infections among infants in Shanghai City from 2024 to 2025].",
+    "source": "Zhonghua Yu Fang Yi Xue Za Zhi",
+    "pubdate": "2026 Dec 16",
+    "authors": [
+      "Liao YT",
+      "Xue YT",
+      "Guo X",
+      "Huang ZY",
+      "Hu XW",
+      "Yang SF",
+      "Li J",
+      "Qiu J",
+      "Huang F",
+      "Xu L",
+      "Sun XD"
+    ],
+    "lastauthor": "Sun XD",
+    "sortfirstauthor": "Liao YT",
+    "journal": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+    "issn": "0253-9624",
+    "essn": "",
+    "doi": "doi: 10.3760/cma.j.cn112150-20260806-00676",
+    "sortpubdate": "2026/12/16 00:00",
+    "epubdate": "2026 Dec 16"
   }
 ]

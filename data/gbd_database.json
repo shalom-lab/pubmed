@@ -119638,5 +119638,136 @@
     "doi": "pii: 242548. doi: 10.13075/ijomeh.1896.02843",
     "sortpubdate": "2026/12/04 00:00",
     "epubdate": "2026 Dec 4"
+  },
+  {
+    "name": "GBD database",
+    "id": "43194513",
+    "title": "The spatiotemporal burden and causal drivers of Traumatic brain injury secondary to self-harm and interpersonal violence, 1990-2023.",
+    "source": "Brain Inj",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Yu L",
+      "He L",
+      "Liu M",
+      "Li P",
+      "Qu M",
+      "Lu Y",
+      "Mi W",
+      "Guo H",
+      "Ma Y",
+      "He Y"
+    ],
+    "lastauthor": "He Y",
+    "sortfirstauthor": "Yu L",
+    "journal": "Brain injury",
+    "issn": "0269-9052",
+    "essn": "1362-301X",
+    "doi": "doi: 10.1080/02699052.2026.2777481",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "GBD database",
+    "id": "43194084",
+    "title": "Self-reported household moldy odor and risk of all-cause mortality among older adults: a prospective cohort study in China.",
+    "source": "Environ Health",
+    "pubdate": "2026 Nov 11",
+    "authors": [
+      "Ma X",
+      "Zhao H",
+      "Sun Z",
+      "Huang C",
+      "Sun M"
+    ],
+    "lastauthor": "Sun M",
+    "sortfirstauthor": "Ma X",
+    "journal": "Environmental health : a global access science source",
+    "issn": "",
+    "essn": "1476-069X",
+    "doi": "doi: 10.1186/s12940-026-01352-1",
+    "sortpubdate": "2026/11/11 00:00",
+    "epubdate": "2026 Nov 11"
+  },
+  {
+    "name": "GBD database",
+    "id": "43193724",
+    "title": "Temporal trends, exploratory projections, and modifiable risk-attributable DALY burden of subarachnoid hemorrhage in China relative to the official G20 aggregate, 1990-2023.",
+    "source": "Neurol Sci",
+    "pubdate": "2026 Dec 16",
+    "authors": [
+      "Shan D",
+      "Huang S",
+      "Jia Q",
+      "Fan Y",
+      "Wang H"
+    ],
+    "lastauthor": "Wang H",
+    "sortfirstauthor": "Shan D",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "issn": "1590-1874",
+    "essn": "1590-3478",
+    "doi": "pii: 29. doi: 10.1007/s10072-026-09618-9",
+    "sortpubdate": "2026/12/16 00:00",
+    "epubdate": "2026 Dec 16"
+  },
+  {
+    "name": "GBD database",
+    "id": "43192594",
+    "title": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+    "source": "Lancet Public Health",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "GBD 2023 Diet Collaborators"
+    ],
+    "lastauthor": "GBD 2023 Diet Collaborators",
+    "sortfirstauthor": "GBD 2023 Diet Collaborators",
+    "journal": "The Lancet. Public health",
+    "issn": "",
+    "essn": "2468-2667",
+    "doi": "pii: S2468-2667(26)00254-9. doi: 10.1016/S2468-2667(26)00254-9",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "GBD database",
+    "id": "43191844",
+    "title": "The Burden of Drug Use Disorders in Europe, 1990-2023: A Descriptive Analysis Based on the Global Burden of Disease Study 2023.",
+    "source": "Eur Addict Res",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Wang X",
+      "Zhou C"
+    ],
+    "lastauthor": "Zhou C",
+    "sortfirstauthor": "Wang X",
+    "journal": "European addiction research",
+    "issn": "1022-6877",
+    "essn": "1421-9891",
+    "doi": "pii: acrag023. doi: 10.1159/ear/acrag023",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "GBD database",
+    "id": "43184850",
+    "title": "Global and Working-age Disease Burden Attributable to Lead Exposure, 1990-2023: A GBD 2023 Analysis.",
+    "source": "Biol Trace Elem Res",
+    "pubdate": "2026 Dec 14",
+    "authors": [
+      "Tang Q",
+      "Chen D",
+      "Zhang L",
+      "Gao Y",
+      "Zhang Z",
+      "Zhang H"
+    ],
+    "lastauthor": "Zhang H",
+    "sortfirstauthor": "Tang Q",
+    "journal": "Biological trace element research",
+    "issn": "0163-4984",
+    "essn": "1559-0720",
+    "doi": "doi: 10.1007/s12011-026-05466-y",
+    "sortpubdate": "2026/12/14 00:00",
+    "epubdate": "2026 Dec 14"
   }
 ]
