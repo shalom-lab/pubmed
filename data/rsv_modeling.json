@@ -10025,7 +10025,7 @@
   {
     "name": "RSV modeling",
     "id": "42895511",
-    "title": "Cost‑effectiveness analysis of the mRNA��1345 RSV vaccine for older adults in Italy.",
+    "title": "Cost‑effectiveness analysis of the mRNA‑1345 RSV vaccine for older adults in Italy.",
     "source": "J Med Econ",
     "pubdate": "2026 Dec",
     "authors": [
@@ -11254,5 +11254,102 @@
     "doi": "doi: 10.1098/rsif.2026.0440",
     "sortpubdate": "2026/12/01 00:00",
     "epubdate": ""
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43206376",
+    "title": "Cost-effectiveness of bivalent RSVpreF vaccination in older adults in Spain using real-world effectiveness data.",
+    "source": "Expert Rev Vaccines",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Redondo Margüello E",
+      "Martinón-Torres F",
+      "Masuet-Aumatell C",
+      "Cantarero D",
+      "Pérez-Troncoso D",
+      "Bellmunt-Domingo A",
+      "Sato R",
+      "López-Gómez V",
+      "López-Ibáñez de Aldecoa A"
+    ],
+    "lastauthor": "López-Ibáñez de Aldecoa A",
+    "sortfirstauthor": "Redondo Margüello E",
+    "journal": "Expert review of vaccines",
+    "issn": "1476-0584",
+    "essn": "1744-8395",
+    "doi": "doi: 10.1080/14760584.2026.2778212",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": "2026 Dec 17"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43206355",
+    "title": "Epidemiological characteristics and prediction of respiratory syncytial virus infection - Qingdao city, 2023-2026.",
+    "source": "Infect Dis (Lond)",
+    "pubdate": "2026 Dec 17",
+    "authors": [
+      "Cong P",
+      "Xue L",
+      "Li J",
+      "Gao Y",
+      "Zhang W",
+      "Zhang J",
+      "Jia J"
+    ],
+    "lastauthor": "Jia J",
+    "sortfirstauthor": "Cong P",
+    "journal": "Infectious diseases (London, England)",
+    "issn": "",
+    "essn": "2374-4243",
+    "doi": "doi: 10.1080/23744235.2026.2778527",
+    "sortpubdate": "2026/12/17 00:00",
+    "epubdate": "2026 Dec 17"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43205628",
+    "title": "When does spike-in normalisation improve quantitative PCR? A variance-component criterion and validation test.",
+    "source": "Anal Biochem",
+    "pubdate": "2026 Dec 17",
+    "authors": [
+      "da Silva JM",
+      "Brito TVR"
+    ],
+    "lastauthor": "Brito TVR",
+    "sortfirstauthor": "da Silva JM",
+    "journal": "Analytical biochemistry",
+    "issn": "0003-2697",
+    "essn": "1096-0309",
+    "doi": "doi: 10.1016/j.ab.2026.116323",
+    "sortpubdate": "2026/12/17 00:00",
+    "epubdate": "2026 Dec 17"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43204958",
+    "title": "Cost-effectiveness of respiratory syncytial virus vaccination for older adults: a modelling analysis.",
+    "source": "Vaccine",
+    "pubdate": "2026 Dec 17",
+    "authors": [
+      "Oliver VL",
+      "Carlin JB",
+      "Wang CY",
+      "Spirkoska V",
+      "Marcato A",
+      "Carville KS",
+      "Moss R",
+      "Price DJ",
+      "Campbell PT",
+      "McVernon J",
+      "Carvalho N"
+    ],
+    "lastauthor": "Carvalho N",
+    "sortfirstauthor": "Oliver VL",
+    "journal": "Vaccine",
+    "issn": "0264-410X",
+    "essn": "1873-2518",
+    "doi": "doi: 10.1016/j.vaccine.2026.129467",
+    "sortpubdate": "2026/12/17 00:00",
+    "epubdate": "2026 Dec 17"
   }
 ]
