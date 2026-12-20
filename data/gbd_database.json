@@ -120374,5 +120374,93 @@
     "doi": "doi: 10.1007/s00277-026-07232-5",
     "sortpubdate": "2026/09/28 00:00",
     "epubdate": "2026 Sep 28"
+  },
+  {
+    "name": "GBD database",
+    "id": "43213186",
+    "title": "Abstract Supplement: Drug Development.",
+    "source": "Alzheimers Dement",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Petrossian L",
+      "Margossian C",
+      "Towsley S",
+      "Margossian Z",
+      "Sarkissian S"
+    ],
+    "lastauthor": "Sarkissian S",
+    "sortfirstauthor": "Petrossian L",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "issn": "1552-5260",
+    "essn": "1552-5279",
+    "doi": "pii: e006928. doi: 10.1002/alz71969_006928",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43212480",
+    "title": "Stroke at younger ages: World Stroke Organization Fact Sheet 2027.",
+    "source": "Int J Stroke",
+    "pubdate": "2026 Dec 18",
+    "authors": [
+      "Nehme A",
+      "Cheng X",
+      "Lau GKK",
+      "de Leeuw FE",
+      "Putaala J",
+      "Thijs V",
+      "Li L"
+    ],
+    "lastauthor": "Li L",
+    "sortfirstauthor": "Nehme A",
+    "journal": "International journal of stroke : official journal of the International Stroke Society",
+    "issn": "1747-4930",
+    "essn": "1747-4949",
+    "doi": "doi: 10.1177/17474930261520487",
+    "sortpubdate": "2026/12/18 00:00",
+    "epubdate": "2026 Dec 18"
+  },
+  {
+    "name": "GBD database",
+    "id": "43212033",
+    "title": "Global Socioeconomic Inequality in Incidence, Mortality, and Disability From Hepato-Pancreato-Biliary Cancers in 2021: A Concentration Index Analysis.",
+    "source": "Cancer Rep (Hoboken)",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Shahbazi F",
+      "Salehi AM",
+      "Rezaei R",
+      "Hasanzarrini M",
+      "Ebrahimi A"
+    ],
+    "lastauthor": "Ebrahimi A",
+    "sortfirstauthor": "Shahbazi F",
+    "journal": "Cancer reports (Hoboken, N.J.)",
+    "issn": "",
+    "essn": "2573-8348",
+    "doi": "pii: e70808. doi: 10.1002/cnr2.70808",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "GBD database",
+    "id": "43206443",
+    "title": "Global and national trends in alcohol-attributable deaths from 1990 to 2023 and projections to 2050.",
+    "source": "NPJ Sci Food",
+    "pubdate": "2026 Aug 31",
+    "authors": [
+      "Li YY",
+      "Jin Y",
+      "Tay FR"
+    ],
+    "lastauthor": "Tay FR",
+    "sortfirstauthor": "Li YY",
+    "journal": "NPJ science of food",
+    "issn": "",
+    "essn": "2396-8370",
+    "doi": "doi: 10.1038/s41538-026-01067-0",
+    "sortpubdate": "2026/08/31 00:00",
+    "epubdate": "2026 Aug 31"
   }
 ]

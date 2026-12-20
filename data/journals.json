@@ -10033,7 +10033,8 @@
   {
     "source": "Int J Retina Vitreous",
     "journal": "International journal of retina and vitreous",
-    "issn": "2056-9920"
+    "issn": "2056-9920",
+    "essn": "2056-9920"
   },
   {
     "source": "Microbiome",
@@ -17958,5 +17959,11 @@
     "source": "Infect Dis (Lond)",
     "journal": "Infectious diseases (London, England)",
     "essn": "2374-4243"
+  },
+  {
+    "source": "J Med Imaging Radiat Oncol",
+    "journal": "Journal of medical imaging and radiation oncology",
+    "issn": "1754-9477",
+    "essn": "1754-9485"
   }
 ]

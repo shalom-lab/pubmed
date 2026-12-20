@@ -12857,7 +12857,7 @@
     "id": "43097264",
     "title": "'Tis the season: how three common respiratory viral infections affect cardiac biomarkers and clinical outcomes.",
     "source": "Infection",
-    "pubdate": "2026 Nov 26",
+    "pubdate": "2026 Dec",
     "authors": [
       "Burkert FR",
       "Niederreiter S",
@@ -12873,7 +12873,7 @@
     "issn": "0300-8126",
     "essn": "1439-0973",
     "doi": "doi: 10.1007/s15010-026-03023-2",
-    "sortpubdate": "2026/11/26 00:00",
+    "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Nov 26"
   },
   {
@@ -13635,5 +13635,31 @@
     "doi": "doi: 10.1080/23744235.2026.2778527",
     "sortpubdate": "2026/12/17 00:00",
     "epubdate": "2026 Dec 17"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43206473",
+    "title": "Pandemic and post-pandemic dynamics of respiratory viruses in a Spanish middle-size city using a long-term wastewater surveillance.",
+    "source": "Npj Viruses",
+    "pubdate": "2026 Sep 10",
+    "authors": [
+      "Casado-Martín L",
+      "Hernández M",
+      "Pérez-Alonso D",
+      "Yeramian N",
+      "Alves-Elois M",
+      "Dorighello-Cadamuro R",
+      "Fongaro G",
+      "Eiros JM",
+      "Rodríguez-Lázaro D"
+    ],
+    "lastauthor": "Rodríguez-Lázaro D",
+    "sortfirstauthor": "Casado-Martín L",
+    "journal": "Npj viruses",
+    "issn": "",
+    "essn": "2948-1767",
+    "doi": "doi: 10.1038/s44298-026-00232-2",
+    "sortpubdate": "2026/09/10 00:00",
+    "epubdate": "2026 Sep 10"
   }
 ]
