@@ -171310,5 +171310,242 @@
     "doi": "doi: 10.1038/s41531-026-01570-x",
     "sortpubdate": "2026/09/09 00:00",
     "epubdate": "2026 Sep 9"
+  },
+  {
+    "name": "NHANES",
+    "id": "43217524",
+    "title": "Nocturia and Sleep Disorders in Women: Circadian Mechanisms and Emerging Chronotherapeutic Strategies.",
+    "source": "Nat Sci Sleep",
+    "pubdate": "2026",
+    "authors": [
+      "Chen X",
+      "Song Y",
+      "Li X",
+      "Zhang P",
+      "Han L",
+      "Li L"
+    ],
+    "lastauthor": "Li L",
+    "sortfirstauthor": "Chen X",
+    "journal": "Nature and science of sleep",
+    "issn": "1179-1608",
+    "essn": "1179-1608",
+    "doi": "doi: 10.2147/NSS.S639704",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43217392",
+    "title": "Novel Body Anthropometrics are Associated With Balance in Middle-Aged and Older Adults.",
+    "source": "Obes Sci Pract",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Twiddy HM",
+      "Tabacu LM",
+      "Swain DP",
+      "Reynolds LJ",
+      "Wilson PB"
+    ],
+    "lastauthor": "Wilson PB",
+    "sortfirstauthor": "Twiddy HM",
+    "journal": "Obesity science & practice",
+    "issn": "",
+    "essn": "2055-2238",
+    "doi": "doi: 10.1002/osp4.70208",
+    "sortpubdate": "2026/12/19 00:00",
+    "epubdate": "2026 Dec 19"
+  },
+  {
+    "name": "NHANES",
+    "id": "43217340",
+    "title": "METS-IR as a Nutrition-Related Metabolic Marker for Mortality Risk Stratification in Adults With NAFLD.",
+    "source": "Food Sci Nutr",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Gu Y",
+      "Fang L",
+      "Song H",
+      "Shan X",
+      "Huang X",
+      "Yu H"
+    ],
+    "lastauthor": "Yu H",
+    "sortfirstauthor": "Gu Y",
+    "journal": "Food science & nutrition",
+    "issn": "2048-7177",
+    "essn": "2048-7177",
+    "doi": "doi: 10.1002/fsn3.72686",
+    "sortpubdate": "2026/12/18 00:00",
+    "epubdate": "2026 Dec 18"
+  },
+  {
+    "name": "NHANES",
+    "id": "43217091",
+    "title": "CARE-state: A missingness-aware digital health framework for survey-based short-term mortality risk surveillance.",
+    "source": "Digit Health",
+    "pubdate": "2026 Jan-Dec",
+    "authors": [
+      "Jin Z",
+      "Sun H",
+      "Sheng Q",
+      "Wu S"
+    ],
+    "lastauthor": "Wu S",
+    "sortfirstauthor": "Jin Z",
+    "journal": "Digital health",
+    "issn": "2055-2076",
+    "essn": "2055-2076",
+    "doi": "doi: 10.1177/20552076261512901",
+    "sortpubdate": "2026/12/02 00:00",
+    "epubdate": "2026 Dec 2"
+  },
+  {
+    "name": "NHANES",
+    "id": "43217003",
+    "title": "Associations of vitamin B6 turnover with prediabetes and diabetes mellitus: an analysis of the National Health and Nutrition Examination Survey dataset.",
+    "source": "Singapore Med J",
+    "pubdate": "2026 Dec 19",
+    "authors": [
+      "Miao W",
+      "Zhao R"
+    ],
+    "lastauthor": "Zhao R",
+    "sortfirstauthor": "Miao W",
+    "journal": "Singapore medical journal",
+    "issn": "0037-5675",
+    "essn": "2737-5935",
+    "doi": "doi: 10.4103/singaporemedj.SMJ-2025-298",
+    "sortpubdate": "2026/12/19 00:00",
+    "epubdate": "2026 Dec 19"
+  },
+  {
+    "name": "NHANES",
+    "id": "43215520",
+    "title": "Abstract Supplement: Public Health.",
+    "source": "Alzheimers Dement",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Liang L",
+      "Zhang X",
+      "Lin J"
+    ],
+    "lastauthor": "Lin J",
+    "sortfirstauthor": "Liang L",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "issn": "1552-5260",
+    "essn": "1552-5279",
+    "doi": "pii: e003563. doi: 10.1002/alz71970_003563",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "NHANES",
+    "id": "43215134",
+    "title": "Abstract Supplement: Public Health.",
+    "source": "Alzheimers Dement",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Liang L"
+    ],
+    "lastauthor": "Liang L",
+    "sortfirstauthor": "Liang L",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "issn": "1552-5260",
+    "essn": "1552-5279",
+    "doi": "pii: e000764. doi: 10.1002/alz71970_000764",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "NHANES",
+    "id": "43214591",
+    "title": "Concordance between eGFR equations despite differences in complication-related thresholds.",
+    "source": "Clin Kidney J",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Lombardi G",
+      "Pottel H",
+      "Delanaye P",
+      "Gambaro G",
+      "De Tomi E",
+      "Ferraro PM"
+    ],
+    "lastauthor": "Ferraro PM",
+    "sortfirstauthor": "Lombardi G",
+    "journal": "Clinical kidney journal",
+    "issn": "2048-8505",
+    "essn": "2048-8513",
+    "doi": "doi: 10.1093/ckj/sfag418",
+    "sortpubdate": "2026/12/12 00:00",
+    "epubdate": "2026 Dec 12"
+  },
+  {
+    "name": "NHANES",
+    "id": "43214221",
+    "title": "Current Use of Prescription Opioid- and Butalbital-Acetaminophen Combination Products and Cognitive Function Among Older U.S. Adults: A Cross-Sectional Analysis of Confounding by Indication.",
+    "source": "J Aging Res",
+    "pubdate": "2026",
+    "authors": [
+      "Ripon RK",
+      "Cruz M",
+      "Volquez M",
+      "Saunik S",
+      "Pawar S",
+      "Khatun H",
+      "Prasad N"
+    ],
+    "lastauthor": "Prasad N",
+    "sortfirstauthor": "Ripon RK",
+    "journal": "Journal of aging research",
+    "issn": "2090-2204",
+    "essn": "2090-2212",
+    "doi": "doi: 10.1155/jare/1560443",
+    "sortpubdate": "2026/12/17 00:00",
+    "epubdate": "2026 Dec 17"
+  },
+  {
+    "name": "NHANES",
+    "id": "43214161",
+    "title": "Explainable machine learning for identifying osteoarthritis comorbidity among adults with diabetes: A nationally representative NHANES study.",
+    "source": "Digit Health",
+    "pubdate": "2026 Jan-Dec",
+    "authors": [
+      "Wu N",
+      "Feng C",
+      "Kuai Z",
+      "Wang J",
+      "Gao L"
+    ],
+    "lastauthor": "Gao L",
+    "sortfirstauthor": "Wu N",
+    "journal": "Digital health",
+    "issn": "2055-2076",
+    "essn": "2055-2076",
+    "doi": "doi: 10.1177/20552076261493661",
+    "sortpubdate": "2026/10/09 00:00",
+    "epubdate": "2026 Oct 9"
+  },
+  {
+    "name": "NHANES",
+    "id": "43214053",
+    "title": "Food and nutrient intake over time: mixed evidence of ethnic disparities.",
+    "source": "Health Equity",
+    "pubdate": "2026 Jan-Dec",
+    "authors": [
+      "Feinman-Welcher M",
+      "Sanchez-Vaznaugh EV",
+      "Acosta ME",
+      "Miller S",
+      "Sánchez BN"
+    ],
+    "lastauthor": "Sánchez BN",
+    "sortfirstauthor": "Feinman-Welcher M",
+    "journal": "Health equity",
+    "issn": "",
+    "essn": "2473-1242",
+    "doi": "doi: 10.1177/24731242261510103",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
   }
 ]
