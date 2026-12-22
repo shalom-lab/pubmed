@@ -5062,5 +5062,29 @@
     "doi": "doi: 10.1007/s10654-026-01437-8",
     "sortpubdate": "2026/11/01 00:00",
     "epubdate": "2026 Oct 12"
+  },
+  {
+    "name": "Vitamin D and respiratory infections",
+    "id": "43002360",
+    "title": "Vitamin D status and COVID-19 severity and outcomes: an observational cohort study.",
+    "source": "Infection",
+    "pubdate": "2026 Dec",
+    "authors": [
+      "Tariq M",
+      "Kim CM",
+      "Seo JW",
+      "Kim DY",
+      "Yun NR",
+      "Olaniyan MA",
+      "Kim DM"
+    ],
+    "lastauthor": "Kim DM",
+    "sortfirstauthor": "Tariq M",
+    "journal": "Infection",
+    "issn": "0300-8126",
+    "essn": "1439-0973",
+    "doi": "doi: 10.1007/s15010-026-02944-2",
+    "sortpubdate": "2026/12/01 00:00",
+    "epubdate": "2026 Nov 9"
   }
 ]
