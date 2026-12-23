@@ -4514,7 +4514,8 @@
   {
     "source": "Biomark Res",
     "journal": "Biomarker research",
-    "issn": "2050-7771"
+    "issn": "2050-7771",
+    "essn": "2050-7771"
   },
   {
     "source": "Neurocrit Care",
@@ -17994,5 +17995,28 @@
     "journal": "Current HIV research",
     "issn": "1570-162X",
     "essn": "1873-4251"
+  },
+  {
+    "source": "Hum Immunol",
+    "journal": "Human immunology",
+    "issn": "0198-8859",
+    "essn": "1879-1166"
+  },
+  {
+    "source": "Pediatr Transplant",
+    "journal": "Pediatric transplantation",
+    "issn": "1397-3142",
+    "essn": "1399-3046"
+  },
+  {
+    "source": "Gynecol Pelvic Med",
+    "journal": "Gynecology and pelvic medicine",
+    "essn": "2617-4499"
+  },
+  {
+    "source": "Can J Psychiatry",
+    "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+    "issn": "0706-7437",
+    "essn": "1497-0015"
   }
 ]
