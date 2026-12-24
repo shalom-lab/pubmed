@@ -172078,5 +172078,251 @@
     "doi": "doi: 10.1186/s12889-026-29632-y",
     "sortpubdate": "2026/10/01 00:00",
     "epubdate": "2026 Oct 1"
+  },
+  {
+    "name": "NHANES",
+    "id": "43234116",
+    "title": "Vision and hearing difficulties and upper-abdominal or stomach pain: Analyses of NHANES and CHARLS.",
+    "source": "Exp Gerontol",
+    "pubdate": "2026 Dec 23",
+    "authors": [
+      "Qi J",
+      "Fang Y",
+      "Shen H",
+      "Zhu L"
+    ],
+    "lastauthor": "Zhu L",
+    "sortfirstauthor": "Qi J",
+    "journal": "Experimental gerontology",
+    "issn": "0531-5565",
+    "essn": "1873-6815",
+    "doi": "doi: 10.1016/j.exger.2026.113428",
+    "sortpubdate": "2026/12/23 00:00",
+    "epubdate": "2026 Dec 23"
+  },
+  {
+    "name": "NHANES",
+    "id": "43233884",
+    "title": "Dietary inflammatory potential, C-reactive protein, and depression: triangulating NHANES observational mediation with Mendelian randomization.",
+    "source": "Psychiatry Res",
+    "pubdate": "2026 Dec 18",
+    "authors": [
+      "Yan Y",
+      "Wang S",
+      "Cheng Y",
+      "Zhou X",
+      "Cheng S"
+    ],
+    "lastauthor": "Cheng S",
+    "sortfirstauthor": "Yan Y",
+    "journal": "Psychiatry research",
+    "issn": "0165-1781",
+    "essn": "1872-7123",
+    "doi": "doi: 10.1016/j.psychres.2026.117727",
+    "sortpubdate": "2026/12/18 00:00",
+    "epubdate": "2026 Dec 18"
+  },
+  {
+    "name": "NHANES",
+    "id": "43233607",
+    "title": "Higher blood selenium is associated with reduced all-cause mortality in US adults with rheumatoid arthritis: Analysis of NHANES data 2011-2018.",
+    "source": "J Trace Elem Med Biol",
+    "pubdate": "2026 Dec 18",
+    "authors": [
+      "Hsiao KH",
+      "Tien YC",
+      "Liu CH",
+      "Wu CL"
+    ],
+    "lastauthor": "Wu CL",
+    "sortfirstauthor": "Hsiao KH",
+    "journal": "Journal of trace elements in medicine and biology : organ of the Society for Minerals and Trace Elements (GMS)",
+    "issn": "0946-672X",
+    "essn": "1878-3252",
+    "doi": "doi: 10.1016/j.jtemb.2026.128013",
+    "sortpubdate": "2026/12/18 00:00",
+    "epubdate": "2026 Dec 18"
+  },
+  {
+    "name": "NHANES",
+    "id": "43233269",
+    "title": "Cholesterol and Triglyceride Reference Data for Children and Adults: United States, August 2021-August 2023.",
+    "source": "Vital Health Stat 3",
+    "pubdate": "2026 Nov",
+    "authors": [
+      "Fryar CD",
+      "Saif NT",
+      "Noiman A",
+      "Hughes JP",
+      "Iniguez M",
+      "Ogden CL"
+    ],
+    "lastauthor": "Ogden CL",
+    "sortfirstauthor": "Fryar CD",
+    "journal": "Vital & health statistics. Series 3, Analytical and epidemiological studies",
+    "issn": "0886-4691",
+    "essn": "",
+    "doi": "doi: 10.15620/cdc/252486",
+    "sortpubdate": "2026/11/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "NHANES",
+    "id": "43232932",
+    "title": "Predicting Depression Using Physical Activity, Sleep, and Demographic Factors in NHANES: A Fairness-Centred Machine Learning Approach.",
+    "source": "Annu Int Conf IEEE Eng Med Biol Soc",
+    "pubdate": "2026 Jul",
+    "authors": [
+      "Wallich M",
+      "Bento M",
+      "Bayat S"
+    ],
+    "lastauthor": "Bayat S",
+    "sortfirstauthor": "Wallich M",
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "issn": "2375-7477",
+    "essn": "2694-0604",
+    "doi": "doi: 10.1109/EMBC60369.2026.11836725",
+    "sortpubdate": "2026/07/01 00:00",
+    "epubdate": ""
+  },
+  {
+    "name": "NHANES",
+    "id": "43231266",
+    "title": "Ten-Year Trends in Eating Alone and Single-Person Households and Their Association with Diabetes: Findings from Korea National Health and Nutrition Examination Survey 2014-2023.",
+    "source": "J Nutr Educ Behav",
+    "pubdate": "2026 Dec 22",
+    "authors": [
+      "Oh EK",
+      "Kim SY",
+      "Kim M",
+      "Lee JJ"
+    ],
+    "lastauthor": "Lee JJ",
+    "sortfirstauthor": "Oh EK",
+    "journal": "Journal of nutrition education and behavior",
+    "issn": "1499-4046",
+    "essn": "1878-2620",
+    "doi": "pii: S1499-4046(26)00527-0. doi: 10.1016/j.jneb.2026.11.011",
+    "sortpubdate": "2026/12/22 00:00",
+    "epubdate": "2026 Dec 22"
+  },
+  {
+    "name": "NHANES",
+    "id": "43230428",
+    "title": "Enhancing Bayesian kernel machine regression for environmental health studies: a dynamic thresholding framework to address variability and skewness in the data.",
+    "source": "Res Stat (Phila)",
+    "pubdate": "2026",
+    "authors": [
+      "Hasan KT",
+      "Odom G",
+      "Bursac Z",
+      "Lucchini R",
+      "Ibrahimou B"
+    ],
+    "lastauthor": "Ibrahimou B",
+    "sortfirstauthor": "Hasan KT",
+    "journal": "Research in statistics (Philadelphia, Pa.)",
+    "issn": "",
+    "essn": "2768-4520",
+    "doi": "doi: 10.1080/27684520.2026.2762229",
+    "sortpubdate": "2026/01/01 00:00",
+    "epubdate": "2026 Nov 30"
+  },
+  {
+    "name": "NHANES",
+    "id": "43229612",
+    "title": "Specific Associations of Varicose Vein Severity, Systemic Inflammatory Burden, and Somatic Depressive Phenotypes: A Cross-Sectional Study.",
+    "source": "Actas Esp Psiquiatr",
+    "pubdate": "2026 Dec 15",
+    "authors": [
+      "Wei T",
+      "Muzhapa M",
+      "Abudusalamu A"
+    ],
+    "lastauthor": "Abudusalamu A",
+    "sortfirstauthor": "Wei T",
+    "journal": "Actas espanolas de psiquiatria",
+    "issn": "1139-9287",
+    "essn": "1578-2735",
+    "doi": "doi: 10.62641/aep.2158",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
+  },
+  {
+    "name": "NHANES",
+    "id": "43229475",
+    "title": "Diethyl Phosphate Exposure and Liver Fibrosis: A Multiomics and Network Toxicology Study Nominating FKBP1A as a Candidate Mediator.",
+    "source": "OMICS",
+    "pubdate": "2026 Dec 22",
+    "authors": [
+      "Luo H",
+      "Zhong C"
+    ],
+    "lastauthor": "Zhong C",
+    "sortfirstauthor": "Luo H",
+    "journal": "Omics : a journal of integrative biology",
+    "issn": "1536-2310",
+    "essn": "1557-8100",
+    "doi": "doi: 10.1177/15578100261514551",
+    "sortpubdate": "2026/12/22 00:00",
+    "epubdate": "2026 Dec 22"
+  },
+  {
+    "name": "NHANES",
+    "id": "43229460",
+    "title": "Letter: Trends in Dairy and Sugar-Sweetened Beverage Consumption among Korean Young Adults Aged 19-29 Years: Analysis of Korea National Health and Nutrition Examination Survey 2010-2021 (J Obes Metab Syndr 2026;35:313-23).",
+    "source": "J Obes Metab Syndr",
+    "pubdate": "2026 Dec 23",
+    "authors": [
+      "Han E"
+    ],
+    "lastauthor": "Han E",
+    "sortfirstauthor": "Han E",
+    "journal": "Journal of obesity & metabolic syndrome",
+    "issn": "2508-6235",
+    "essn": "2508-7576",
+    "doi": "doi: 10.7570/jomes26048",
+    "sortpubdate": "2026/12/23 00:00",
+    "epubdate": "2026 Dec 23"
+  },
+  {
+    "name": "NHANES",
+    "id": "43229435",
+    "title": "Letter: Interpreting Divergent Child Obesity Surveillance Signals During the COVID-19 Pandemic: Comparing Parent-Reported NSCH and Measured NHANES, United States, 2016-2023.",
+    "source": "Child Obes",
+    "pubdate": "2026 Dec 22",
+    "authors": [
+      "Hirai AH",
+      "Kenney MK"
+    ],
+    "lastauthor": "Kenney MK",
+    "sortfirstauthor": "Hirai AH",
+    "journal": "Childhood obesity (Print)",
+    "issn": "2153-2168",
+    "essn": "2153-2176",
+    "doi": "doi: 10.1177/21532176261519092",
+    "sortpubdate": "2026/12/22 00:00",
+    "epubdate": "2026 Dec 22"
+  },
+  {
+    "name": "NHANES",
+    "id": "43229101",
+    "title": "Association between health literacy, tobacco use patterns, and cessation behaviors among Korean adults: a population-based cross-sectional study.",
+    "source": "BMC Public Health",
+    "pubdate": "2026 Oct 5",
+    "authors": [
+      "Yang J",
+      "Lee D",
+      "Kwon K"
+    ],
+    "lastauthor": "Kwon K",
+    "sortfirstauthor": "Yang J",
+    "journal": "BMC public health",
+    "issn": "",
+    "essn": "1471-2458",
+    "doi": "pii: 4025. doi: 10.1186/s12889-026-29786-9",
+    "sortpubdate": "2026/10/05 00:00",
+    "epubdate": "2026 Oct 5"
   }
 ]
