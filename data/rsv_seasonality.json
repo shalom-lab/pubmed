@@ -13312,7 +13312,7 @@
     "id": "43143140",
     "title": "Respiratory viral activity and pediatric orbital cellulitis: a statewide ecological time series study.",
     "source": "J AAPOS",
-    "pubdate": "2026 Dec 5",
+    "pubdate": "2026 Dec",
     "authors": [
       "Larsen J",
       "Summers R",
@@ -13324,7 +13324,7 @@
     "issn": "1091-8531",
     "essn": "1528-3933",
     "doi": "doi: 10.1016/j.jaapos.2026.105374",
-    "sortpubdate": "2026/12/05 00:00",
+    "sortpubdate": "2026/12/01 00:00",
     "epubdate": "2026 Dec 5"
   },
   {
@@ -13685,5 +13685,89 @@
     "doi": "doi: 10.5339/qmj.2026.69",
     "sortpubdate": "2026/11/17 00:00",
     "epubdate": "2026 Nov 17"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43239493",
+    "title": "Advancing Vaccine Adjuvants: Regulatory Frameworks and Developmental Strategies.",
+    "source": "Vaccines (Basel)",
+    "pubdate": "2026 Nov 21",
+    "authors": [
+      "Naqvi Y",
+      "Leitner WW",
+      "Garcon N",
+      "Sabet-Azad R",
+      "Guzzi A",
+      "Fullen DJ",
+      "Christensen D",
+      "Askary SH",
+      "Graham V",
+      "Hacker A"
+    ],
+    "lastauthor": "Hacker A",
+    "sortfirstauthor": "Naqvi Y",
+    "journal": "Vaccines",
+    "issn": "2076-393X",
+    "essn": "",
+    "doi": "pii: 1006. doi: 10.3390/vaccines14121006",
+    "sortpubdate": "2026/11/21 00:00",
+    "epubdate": "2026 Nov 21"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43238742",
+    "title": "Ten Years of Respiratory Pathogen Surveillance in the Azores: Seasonal Dynamics in the Context of the COVID-19 Pandemic.",
+    "source": "Infect Dis Rep",
+    "pubdate": "2026 Dec 10",
+    "authors": [
+      "Parreira B",
+      "Soares M",
+      "Sousa M",
+      "Dutra I",
+      "Meneses R",
+      "Santos M",
+      "Pinheiro JP",
+      "Sousa P",
+      "Bettencourt B",
+      "Menezes S",
+      "Moules I",
+      "Rocha F",
+      "Couto AR"
+    ],
+    "lastauthor": "Couto AR",
+    "sortfirstauthor": "Parreira B",
+    "journal": "Infectious disease reports",
+    "issn": "2036-7430",
+    "essn": "",
+    "doi": "pii: 144. doi: 10.3390/idr18060144",
+    "sortpubdate": "2026/12/10 00:00",
+    "epubdate": "2026 Dec 10"
+  },
+  {
+    "name": "RSV seasonality",
+    "id": "43235667",
+    "title": "[Epidemiological characteristics and comparison of predictive models for respiratory syncytial virus infection in Guangdong Province, during the 2023-2026 surveillance years].",
+    "source": "Zhonghua Liu Xing Bing Xue Za Zhi",
+    "pubdate": "2026 Dec 10",
+    "authors": [
+      "Li YH",
+      "Zeng YT",
+      "Hu JX",
+      "Zhang CX",
+      "Liu JD",
+      "Che RF",
+      "Zhuang YL",
+      "Zhang M",
+      "Kang M",
+      "Deng AP"
+    ],
+    "lastauthor": "Deng AP",
+    "sortfirstauthor": "Li YH",
+    "journal": "Zhonghua liu xing bing xue za zhi = Zhonghua liuxingbingxue zazhi",
+    "issn": "0254-6450",
+    "essn": "",
+    "doi": "doi: 10.3760/cma.j.cn112338-20260526-00394",
+    "sortpubdate": "2026/12/10 00:00",
+    "epubdate": ""
   }
 ]

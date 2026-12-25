@@ -11351,5 +11351,58 @@
     "doi": "doi: 10.1016/j.vaccine.2026.129467",
     "sortpubdate": "2026/12/17 00:00",
     "epubdate": "2026 Dec 17"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43239566",
+    "title": "Burden of Influenza, COVID-19 and RSV in Older Adults in the US and UK: A Comparative Review of Surveillance and Modelling Evidence.",
+    "source": "Vaccines (Basel)",
+    "pubdate": "2026 Dec 14",
+    "authors": [
+      "Zijlstra M",
+      "de Braak S",
+      "Mould-Quevedo J",
+      "van der Schans S",
+      "Faust SN",
+      "Kassianos G",
+      "Neumann PJ",
+      "Pelton SI",
+      "Postma MJ"
+    ],
+    "lastauthor": "Postma MJ",
+    "sortfirstauthor": "Zijlstra M",
+    "journal": "Vaccines",
+    "issn": "2076-393X",
+    "essn": "",
+    "doi": "pii: 1081. doi: 10.3390/vaccines14121081",
+    "sortpubdate": "2026/12/14 00:00",
+    "epubdate": "2026 Dec 14"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43235667",
+    "title": "[Epidemiological characteristics and comparison of predictive models for respiratory syncytial virus infection in Guangdong Province, during the 2023-2026 surveillance years].",
+    "source": "Zhonghua Liu Xing Bing Xue Za Zhi",
+    "pubdate": "2026 Dec 10",
+    "authors": [
+      "Li YH",
+      "Zeng YT",
+      "Hu JX",
+      "Zhang CX",
+      "Liu JD",
+      "Che RF",
+      "Zhuang YL",
+      "Zhang M",
+      "Kang M",
+      "Deng AP"
+    ],
+    "lastauthor": "Deng AP",
+    "sortfirstauthor": "Li YH",
+    "journal": "Zhonghua liu xing bing xue za zhi = Zhonghua liuxingbingxue zazhi",
+    "issn": "0254-6450",
+    "essn": "",
+    "doi": "doi: 10.3760/cma.j.cn112338-20260526-00394",
+    "sortpubdate": "2026/12/10 00:00",
+    "epubdate": ""
   }
 ]
