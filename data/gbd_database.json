@@ -122035,5 +122035,32 @@
     "doi": "doi: 10.3760/cma.j.cn112139-20260529-00229",
     "sortpubdate": "2026/12/25 00:00",
     "epubdate": "2026 Dec 25"
+  },
+  {
+    "name": "GBD database",
+    "id": "43243791",
+    "title": "Blindness and vision impairment attributable to type 2 diabetes: GBD 2023 estimates and projections to 2050.",
+    "source": "Diabetes Res Clin Pract",
+    "pubdate": "2026 Dec 27",
+    "authors": [
+      "Sun K",
+      "Wang Z",
+      "Xie H",
+      "Ye Z",
+      "Zeng W",
+      "Zheng T",
+      "Li Y",
+      "Hamedani SA",
+      "He T",
+      "Ke M"
+    ],
+    "lastauthor": "Ke M",
+    "sortfirstauthor": "Sun K",
+    "journal": "Diabetes research and clinical practice",
+    "issn": "0168-8227",
+    "essn": "1872-8227",
+    "doi": "doi: 10.1016/j.diabres.2026.113760",
+    "sortpubdate": "2026/12/27 00:00",
+    "epubdate": "2026 Dec 27"
   }
 ]
