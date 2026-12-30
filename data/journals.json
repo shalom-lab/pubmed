@@ -1261,7 +1261,8 @@
   {
     "source": "Neurol Clin Pract",
     "journal": "Neurology. Clinical practice",
-    "issn": "2163-0402"
+    "issn": "2163-0402",
+    "essn": "2163-0933"
   },
   {
     "source": "Front Psychiatry",
@@ -18091,6 +18092,7 @@
   {
     "source": "Cancer Pathog Ther",
     "journal": "Cancer pathogenesis and therapy",
+    "issn": "2097-2563",
     "essn": "2949-7132"
   },
   {
@@ -18103,5 +18105,17 @@
     "journal": "Tropical biomedicine",
     "issn": "0127-5720",
     "essn": "2521-9855"
+  },
+  {
+    "source": "J Microbiol Biotechnol",
+    "journal": "Journal of microbiology and biotechnology",
+    "issn": "1017-7825",
+    "essn": "1738-8872"
+  },
+  {
+    "source": "Int J Toxicol",
+    "journal": "International journal of toxicology",
+    "issn": "1091-5818",
+    "essn": "1092-874X"
   }
 ]

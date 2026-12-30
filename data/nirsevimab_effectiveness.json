@@ -8669,9 +8669,31 @@
     "sortfirstauthor": "Baldassarre ME",
     "journal": "Frontiers in pediatrics",
     "issn": "2296-2360",
-    "essn": "",
+    "essn": "2296-2360",
     "doi": "doi: 10.3389/fped.2026.1945429",
     "sortpubdate": "2026/12/14 00:00",
     "epubdate": "2026 Dec 14"
+  },
+  {
+    "name": "Nirsevimab effectiveness",
+    "id": "43250459",
+    "title": "Nirsevimab for Respiratory Syncytial Virus Prophylaxis in Infants: Evaluating the Potential Impact in the Paraguayan Healthcare System.",
+    "source": "Value Health Reg Issues",
+    "pubdate": "2026 Dec 28",
+    "authors": [
+      "Armijo N",
+      "Vera M",
+      "Martínez de Cuellar C",
+      "Espinoza MA",
+      "Balmaceda C"
+    ],
+    "lastauthor": "Balmaceda C",
+    "sortfirstauthor": "Armijo N",
+    "journal": "Value in health regional issues",
+    "issn": "2212-1099",
+    "essn": "2212-1102",
+    "doi": "doi: 10.1016/j.vhri.2026.102178",
+    "sortpubdate": "2026/12/28 00:00",
+    "epubdate": "2026 Dec 28"
   }
 ]

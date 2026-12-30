@@ -11310,7 +11310,7 @@
     "id": "43205628",
     "title": "When does spike-in normalisation improve quantitative PCR? A variance-component criterion and validation test.",
     "source": "Anal Biochem",
-    "pubdate": "2026 Dec 17",
+    "pubdate": "2027 Mar",
     "authors": [
       "Monteiro da Silva J",
       "Raniéri Brito TV"
@@ -11321,7 +11321,7 @@
     "issn": "0003-2697",
     "essn": "1096-0309",
     "doi": "doi: 10.1016/j.ab.2026.116323",
-    "sortpubdate": "2026/12/17 00:00",
+    "sortpubdate": "2027/03/01 00:00",
     "epubdate": "2026 Dec 17"
   },
   {
@@ -11329,7 +11329,7 @@
     "id": "43204958",
     "title": "Cost-effectiveness of respiratory syncytial virus vaccination for older adults: a modelling analysis.",
     "source": "Vaccine",
-    "pubdate": "2026 Dec 17",
+    "pubdate": "2027 Feb 6",
     "authors": [
       "Oliver VL",
       "Carlin JB",
@@ -11349,7 +11349,7 @@
     "issn": "0264-410X",
     "essn": "1873-2518",
     "doi": "doi: 10.1016/j.vaccine.2026.129467",
-    "sortpubdate": "2026/12/17 00:00",
+    "sortpubdate": "2027/02/06 00:00",
     "epubdate": "2026 Dec 17"
   },
   {
@@ -11430,5 +11430,62 @@
     "doi": "doi: 10.3390/vaccines14121081",
     "sortpubdate": "2026/12/14 00:00",
     "epubdate": "2026 Dec 14"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43253023",
+    "title": "Establishing a Controlled Human Infection Model with a contemporary Respiratory Syncytial Virus B challenge agent in healthy participants.",
+    "source": "J Infect Dis",
+    "pubdate": "2026 Dec 29",
+    "authors": [
+      "Cnossen VM",
+      "van Ruissen MCE",
+      "Barzu S",
+      "Folegatti P",
+      "Viebig NK",
+      "Dasyam DB",
+      "Struyf F",
+      "de Kam ML",
+      "Jeeninga RE",
+      "Vink-Hemeling S",
+      "Ludlow M",
+      "Rimmelzwaan GF",
+      "Osterhaus ADME",
+      "Chiu C",
+      "Ascough SC",
+      "Klarenbeek NB",
+      "Roestenberg M",
+      "Kamerling IMC"
+    ],
+    "lastauthor": "Kamerling IMC",
+    "sortfirstauthor": "Cnossen VM",
+    "journal": "The Journal of infectious diseases",
+    "issn": "0022-1899",
+    "essn": "1537-6613",
+    "doi": "pii: jiag628. doi: 10.1093/infdis/jiag628",
+    "sortpubdate": "2026/12/29 00:00",
+    "epubdate": "2026 Dec 29"
+  },
+  {
+    "name": "RSV modeling",
+    "id": "43250459",
+    "title": "Nirsevimab for Respiratory Syncytial Virus Prophylaxis in Infants: Evaluating the Potential Impact in the Paraguayan Healthcare System.",
+    "source": "Value Health Reg Issues",
+    "pubdate": "2026 Dec 28",
+    "authors": [
+      "Armijo N",
+      "Vera M",
+      "Martínez de Cuellar C",
+      "Espinoza MA",
+      "Balmaceda C"
+    ],
+    "lastauthor": "Balmaceda C",
+    "sortfirstauthor": "Armijo N",
+    "journal": "Value in health regional issues",
+    "issn": "2212-1099",
+    "essn": "2212-1102",
+    "doi": "doi: 10.1016/j.vhri.2026.102178",
+    "sortpubdate": "2026/12/28 00:00",
+    "epubdate": "2026 Dec 28"
   }
 ]
