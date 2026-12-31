@@ -172745,7 +172745,7 @@
   {
     "name": "NHANES",
     "id": "43243247",
-    "title": "Urinary Arsenic, Cognitive Function, and Dietary Modification in Older Adults: NHANES 2011-2014.",
+    "title": "Urinary arsenic, cognitive function, and dietary modification in older adults: NHANES 2011-2014.",
     "source": "Neurotoxicology",
     "pubdate": "2026 Dec 26",
     "authors": [
@@ -173771,5 +173771,203 @@
     "doi": "doi: 10.1016/j.vaccine.2026.129516",
     "sortpubdate": "2026/12/28 00:00",
     "epubdate": "2026 Dec 28"
+  },
+  {
+    "name": "NHANES",
+    "id": "43259104",
+    "title": "Association Between Xerostomia and Depressive Symptoms: A Population-Based Study.",
+    "source": "Int J Psychiatry Med",
+    "pubdate": "2026 Dec 30",
+    "authors": [
+      "Huang C",
+      "Zhang D",
+      "Zhao H"
+    ],
+    "lastauthor": "Zhao H",
+    "sortfirstauthor": "Huang C",
+    "journal": "International journal of psychiatry in medicine",
+    "issn": "0091-2174",
+    "essn": "1541-3527",
+    "doi": "doi: 10.1177/00912174261520857",
+    "sortpubdate": "2026/12/30 00:00",
+    "epubdate": "2026 Dec 30"
+  },
+  {
+    "name": "NHANES",
+    "id": "43258823",
+    "title": "Clinical obesity is strongly associated with steatotic liver disease and increased liver stiffness as a surrogate of fibrosis: A cross-sectional study.",
+    "source": "Metabolism",
+    "pubdate": "2026 Dec 30",
+    "authors": [
+      "Zelber-Sagi S",
+      "Paik JM",
+      "Grinshpan LS",
+      "Ivancovsky-Wajcman D",
+      "Henry L",
+      "Younossi ZM"
+    ],
+    "lastauthor": "Younossi ZM",
+    "sortfirstauthor": "Zelber-Sagi S",
+    "journal": "Metabolism: clinical and experimental",
+    "issn": "0026-0495",
+    "essn": "1532-8600",
+    "doi": "doi: 10.1016/j.metabol.2026.156911",
+    "sortpubdate": "2026/12/30 00:00",
+    "epubdate": "2026 Dec 30"
+  },
+  {
+    "name": "NHANES",
+    "id": "43258661",
+    "title": "Associations of the cholesterol, high-density lipoprotein cholesterol, and glucose index and its anthropometric derivatives with prevalent cardiovascular-liver-metabolic multimorbidity and mortality among adults with cardiovascular-liver-metabolic multimorbidity.",
+    "source": "Diabetes Res Clin Pract",
+    "pubdate": "2026 Dec 30",
+    "authors": [
+      "Chen W",
+      "Liu X",
+      "Jing H"
+    ],
+    "lastauthor": "Jing H",
+    "sortfirstauthor": "Chen W",
+    "journal": "Diabetes research and clinical practice",
+    "issn": "0168-8227",
+    "essn": "1872-8227",
+    "doi": "doi: 10.1016/j.diabres.2026.113730",
+    "sortpubdate": "2026/12/30 00:00",
+    "epubdate": "2026 Dec 30"
+  },
+  {
+    "name": "NHANES",
+    "id": "43257829",
+    "title": "Serum apolipoprotein B and stroke: Convergent evidence from a nationally representative U.S. population and an independent Chinese clinical cohort.",
+    "source": "PLoS One",
+    "pubdate": "2026",
+    "authors": [
+      "Jian J",
+      "Ye Y",
+      "Zhou Y",
+      "Zhu M",
+      "Huang D",
+      "Zeng J"
+    ],
+    "lastauthor": "Zeng J",
+    "sortfirstauthor": "Jian J",
+    "journal": "PloS one",
+    "issn": "",
+    "essn": "1932-6203",
+    "doi": "doi: 10.1371/journal.pone.0364693",
+    "sortpubdate": "2026/12/30 00:00",
+    "epubdate": "2026 Dec 30"
+  },
+  {
+    "name": "NHANES",
+    "id": "43257429",
+    "title": "Association of Serum Uric Acid with Systemic Inflammation in Osteoarthritis: Population-Based Analysis and an Independent Clinical Cohort.",
+    "source": "J Vis Exp",
+    "pubdate": "2026 Dec 18",
+    "authors": [
+      "Zheng X",
+      "Huang R",
+      "Wei Y",
+      "Yap CP",
+      "Qin Q"
+    ],
+    "lastauthor": "Qin Q",
+    "sortfirstauthor": "Zheng X",
+    "journal": "Journal of visualized experiments : JoVE",
+    "issn": "",
+    "essn": "1940-087X",
+    "doi": "doi: 10.3791/75426",
+    "sortpubdate": "2026/12/18 00:00",
+    "epubdate": "2026 Dec 18"
+  },
+  {
+    "name": "NHANES",
+    "id": "43256885",
+    "title": "Metabolic and dietary signatures of gallstone history: explainable machine learning across nutrient and food-group data from the 2017-2018 National Health and Nutrition Examination Survey.",
+    "source": "J Glob Health",
+    "pubdate": "2026 Dec 30",
+    "authors": [
+      "Zheng B",
+      "Lin N",
+      "Huang Z",
+      "Wang Z",
+      "Yao J"
+    ],
+    "lastauthor": "Yao J",
+    "sortfirstauthor": "Zheng B",
+    "journal": "Journal of global health",
+    "issn": "2047-2978",
+    "essn": "2047-2986",
+    "doi": "doi: 10.7189/jogh.16.04451",
+    "sortpubdate": "2026/12/30 00:00",
+    "epubdate": "2026 Dec 30"
+  },
+  {
+    "name": "NHANES",
+    "id": "43256029",
+    "title": "Development and Validation of a Machine Learning Model for Predicting Chronic Kidney Disease Risk Based on Dietary Antioxidants in Physically Inactive Older Adults With Hypertension.",
+    "source": "Food Sci Nutr",
+    "pubdate": "2027 Jan",
+    "authors": [
+      "Lin Z",
+      "Sim YJ",
+      "Li H",
+      "Yao Y",
+      "ShangGuan Y",
+      "Yan L"
+    ],
+    "lastauthor": "Yan L",
+    "sortfirstauthor": "Lin Z",
+    "journal": "Food science & nutrition",
+    "issn": "2048-7177",
+    "essn": "2048-7177",
+    "doi": "doi: 10.1002/fsn3.72747",
+    "sortpubdate": "2026/12/29 00:00",
+    "epubdate": "2026 Dec 29"
+  },
+  {
+    "name": "NHANES",
+    "id": "43255912",
+    "title": "Distance, Survival, and Sex: Addressing a 3-Way Trade-off in Healthspan Trial Recruitment.",
+    "source": "Comput Struct Biotechnol J",
+    "pubdate": "2026",
+    "authors": [
+      "Harding AS",
+      "Coward J",
+      "Feng J",
+      "Tian T"
+    ],
+    "lastauthor": "Tian T",
+    "sortfirstauthor": "Harding AS",
+    "journal": "Computational and structural biotechnology journal",
+    "issn": "2001-0370",
+    "essn": "2001-0370",
+    "doi": "doi: 10.34133/csbj.0292",
+    "sortpubdate": "2026/12/29 00:00",
+    "epubdate": "2026 Dec 29"
+  },
+  {
+    "name": "NHANES",
+    "id": "43255541",
+    "title": "Anatomic disease extent, systemic vulnerability, and competing long-term outcomes after percutaneous coronary intervention in patients with reduced estimated glomerular filtration rate.",
+    "source": "Front Cardiovasc Med",
+    "pubdate": "2026",
+    "authors": [
+      "Yao C",
+      "Wang G",
+      "Wei A",
+      "Wen Z",
+      "Fang S",
+      "Guo N",
+      "Yan L"
+    ],
+    "lastauthor": "Yan L",
+    "sortfirstauthor": "Yao C",
+    "journal": "Frontiers in cardiovascular medicine",
+    "issn": "2297-055X",
+    "essn": "2297-055X",
+    "doi": "doi: 10.3389/fcvm.2026.2018047",
+    "sortpubdate": "2026/12/15 00:00",
+    "epubdate": "2026 Dec 15"
   }
 ]
